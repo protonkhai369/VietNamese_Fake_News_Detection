@@ -1,0 +1,33 @@
+# Dependencies for Vietnamese Fake News Detection Big Data Platform
+
+# Core
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Kafka
+kafka-python>=2.0.2
+
+# Spark
+pyspark>=3.4.0
+
+# Deep Learning
+torch>=2.0.0
+transformers>=4.30.0
+sentencepiece>=0.1.99
+
+# Database
+psycopg2-binary>=2.9.0
+SQLAlchemy>=2.0.0
+
+# Visualization
+streamlit>=1.25.0
+plotly>=5.15.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+
+# Airflow (if not using Docker)
+# apache-airflow>=2.9.0
+# apache-airflow-providers-apache-kafka>=1.0.0
+# apache-airflow-providers-apache-spark>=4.0.0

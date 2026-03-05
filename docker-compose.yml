@@ -1,0 +1,272 @@
+services:
+  # ============= Zookeeper =============
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.4.0
+    container_name: zookeeper
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+    ports:
+      - "2181:2181"
+    volumes:
+      - zookeeper_data:/var/lib/zookeeper/data
+    healthcheck:
+      test: ["CMD", "nc", "-z", "localhost", "2181"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - fake_news_network
+
+  # ============= Kafka =============
+  kafka:
+    image: confluentinc/cp-kafka:7.4.0
+    container_name: kafka
+    depends_on:
+      zookeeper:
+        condition: service_healthy
+    ports:
+      - "9092:9092"
+      - "29092:29092"
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,PLAINTEXT_HOST://localhost:29092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+    volumes:
+      - kafka_data:/var/lib/kafka/data
+    healthcheck:
+      test: ["CMD", "kafka-topics", "--bootstrap-server", "localhost:9092", "--list"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+    networks:
+      - fake_news_network
+
+  # ============= PostgreSQL =============
+  postgres:
+    image: postgres:15
+    container_name: postgres
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./fake_news_streaming/scripts/create_table.sql:/docker-entrypoint-initdb.d/01_create_table.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U airflow"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - fake_news_network
+
+
+  # ============= Spark Master =============
+  spark-master:
+    image: apache/spark:3.5.0
+    container_name: spark-master
+    environment:
+      - SPARK_MODE=master
+    ports:
+      - "8081:8080"
+      - "7077:7077"
+    volumes:
+      - ./fake_news_streaming:/app/fake_news_streaming
+      - ./result:/app/models
+      - spark_checkpoints:/app/checkpoints
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.master.Master
+    networks:
+      - fake_news_network
+
+  # ============= Spark Consumer (Auto-run when data arrives) =============
+  spark-consumer:
+    image: demo_se363-fake-news-app:local
+    container_name: spark-consumer
+    depends_on:
+      kafka:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+      spark-master:
+        condition: service_started
+    environment:
+      KAFKA_BROKER: kafka:9092
+      KAFKA_TOPIC: fake-news-input
+      POSTGRES_URL: jdbc:postgresql://postgres:5432/airflow
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      # ✅ 3-CLASS MODEL (PhoBERT + BiLSTM)
+      MODEL_PATH: /app/result/phobert_bilstm_checkpoint.pt
+      CHECKPOINT_PATH: /app/checkpoints/kafka_streaming
+      # BiLSTM Configuration (matching notebook)
+      LSTM_HIDDEN: "256"
+      LSTM_LAYERS: "2"
+      DROPOUT: "0.3"
+      MAX_LENGTH: "256"
+    volumes:
+      - ./fake_news_streaming:/app/fake_news_streaming
+      - ./result:/app/result
+      - ./fake_news_streaming/data:/app/data
+      - spark_checkpoints:/app/checkpoints
+    networks:
+      - fake_news_network
+    command: ["bash", "-c", "echo '⏳ Waiting for services...' && sleep 30 && echo '🚀 Starting Spark Streaming Consumer (3-class)...' && cd /app/fake_news_streaming/scripts && spark-submit --packages org.apache.spark:spark-sql-kafka-0-10_2.12:3.4.1,org.postgresql:postgresql:42.6.0 --conf spark.driver.memory=2g --conf spark.executor.memory=2g consumer_spark_lstm.py"]
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    restart: unless-stopped
+
+  fake-news-app:
+    image: demo_se363-fake-news-app:local
+    container_name: fake-news-app
+    depends_on:
+      kafka:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+    environment:
+      KAFKA_BROKER: kafka:9092
+      KAFKA_TOPIC: fake-news-input
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+      # ✅ 3-CLASS MODEL (PhoBERT + BiLSTM)
+      MODEL_PATH: /app/result/phobert_bilstm_checkpoint.pt
+      DATA_PATH: /app/data/holdout_1000_records.csv
+      # BiLSTM Configuration
+      LSTM_HIDDEN: "256"
+      LSTM_LAYERS: "2"
+    ports:
+      - "8502:8502"  # Streamlit
+    volumes:
+      - ./fake_news_streaming:/app/fake_news_streaming
+      - ./scripts:/app/scripts
+      - ./result:/app/result
+      - ./fake_news_streaming/data:/app/data
+      - ./dag:/app/dag
+      - spark_checkpoints:/app/checkpoints
+    networks:
+      - fake_news_network
+    command: ["python", "/app/scripts/entrypoint.py"]
+
+  # ============= Data Producer (Automated Stream) =============
+  data-producer:
+    image: demo_se363-fake-news-app:local
+    container_name: data-producer
+    depends_on:
+      kafka:
+        condition: service_healthy
+    environment:
+      KAFKA_BROKER: kafka:9092
+      KAFKA_TOPIC: fake-news-input
+      DATA_PATH: /app/data/holdout_1000_records.csv
+    volumes:
+      - ./fake_news_streaming:/app/fake_news_streaming
+      - ./result:/app/result
+    command: ["python", "/app/fake_news_streaming/scripts/text_producer.py", "--mode", "continuous", "--duration", "1440", "--delay", "5"]
+    networks:
+      - fake_news_network
+
+  # ============= Airflow Scheduler =============
+  airflow-scheduler:
+    image: demo_se363_airflow:custom
+    container_name: airflow-scheduler
+    depends_on:
+      postgres:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres:5432/airflow
+      AIRFLOW__CORE__FERNET_KEY: ''
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: 'false'
+      AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+      AIRFLOW__SCHEDULER__ENABLE_HEALTH_CHECK: 'true'
+      KAFKA_BROKER: kafka:9092
+      KAFKA_TOPIC: fake-news-input
+      POSTGRES_HOST: postgres
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+      MODEL_PATH: /opt/airflow/models/model_bartpho.pth
+      DATASET_PATH: /opt/airflow/projects/Dataset
+    volumes:
+      - ./dag:/opt/airflow/dags
+      - ./fake_news_streaming:/opt/airflow/projects/fake_news_streaming
+      - ./result:/opt/airflow/models
+      - "c:/Users/Khai Nguyen/Downloads/Vietnamese_Fake_News_Detection/vfnd-vietnamese-fake-news-datasets/Dataset:/opt/airflow/projects/Dataset"
+      - airflow_logs:/opt/airflow/logs
+      - spark_checkpoints:/opt/airflow/checkpoints
+      - /var/run/docker.sock:/var/run/docker.sock
+    command: >
+      bash -c "
+        airflow db migrate &&
+        airflow users create --username admin --password admin --firstname Admin --lastname User --role Admin --email admin@example.com || true &&
+        airflow scheduler
+      "
+    healthcheck:
+      test: ["CMD", "airflow", "jobs", "check", "--job-type", "SchedulerJob", "--hostname", "$${HOSTNAME}"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    networks:
+      - fake_news_network
+
+  # ============= Airflow Webserver (DISABLED) =============
+  # airflow-webserver:
+  #   image: demo_se363_airflow:custom
+  #   container_name: airflow-webserver
+  #   depends_on:
+  #     - airflow-scheduler
+  #   environment:
+  #     AIRFLOW__CORE__EXECUTOR: LocalExecutor
+  #     AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres:5432/airflow
+  #     AIRFLOW__CORE__FERNET_KEY: ''
+  #     AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+  #     AIRFLOW__WEBSERVER__EXPOSE_CONFIG: 'true'
+  #     KAFKA_BROKER: kafka:9092
+  #     KAFKA_TOPIC: fake-news-input
+  #     DATASET_PATH: /opt/airflow/projects/Dataset
+  #   ports:
+  #     - "8080:8080"
+  #   volumes:
+  #     - ./dag:/opt/airflow/dags
+  #     - ./fake_news_streaming:/opt/airflow/projects/fake_news_streaming
+  #     - ./result:/opt/airflow/models
+  #     - "c:/Users/Khai Nguyen/Downloads/Vietnamese_Fake_News_Detection/vfnd-vietnamese-fake-news-datasets/Dataset:/opt/airflow/projects/Dataset"
+  #     - airflow_logs:/opt/airflow/logs
+  #   command: >
+  #     bash -c "
+  #       airflow webserver
+  #     "
+  #   healthcheck:
+  #     test: ["CMD", "curl", "--fail", "http://localhost:8080/health"]
+  #     interval: 30s
+  #     timeout: 10s
+  #     retries: 5
+  #     start_period: 60s
+  #   networks:
+  #     - fake_news_network
+
+volumes:
+  zookeeper_data:
+  kafka_data:
+  postgres_data:
+  spark_checkpoints:
+  airflow_logs:
+
+networks:
+  fake_news_network:
+    driver: bridge

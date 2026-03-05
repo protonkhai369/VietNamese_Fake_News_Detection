@@ -1,0 +1,988 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.35kB 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/apache/airflow:2.7.3-python3.10
+#2 ...
+
+#3 [auth] apache/airflow:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/apache/airflow:2.7.3-python3.10
+#2 DONE 3.7s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [1/6] FROM docker.io/apache/airflow:2.7.3-python3.10@sha256:19586e24db101ba0a58e5bd515242b880f6ade6a49ed4a4f622c9746825ec7eb
+#6 resolve docker.io/apache/airflow:2.7.3-python3.10@sha256:19586e24db101ba0a58e5bd515242b880f6ade6a49ed4a4f622c9746825ec7eb 0.0s done
+#6 ...
+
+#5 [internal] load build context
+#5 transferring context: 164B 0.0s done
+#5 DONE 0.1s
+
+#6 [1/6] FROM docker.io/apache/airflow:2.7.3-python3.10@sha256:19586e24db101ba0a58e5bd515242b880f6ade6a49ed4a4f622c9746825ec7eb
+#6 DONE 0.7s
+
+#6 [1/6] FROM docker.io/apache/airflow:2.7.3-python3.10@sha256:19586e24db101ba0a58e5bd515242b880f6ade6a49ed4a4f622c9746825ec7eb
+#6 sha256:5fbe5ff517c2899a6b2ebf84c25cb455cbabbf2950848140c4d1989bd00178ed 0B / 175B 0.2s
+#6 sha256:cbeb9cf2de37f5d05f9c815478bf4f43bdb6b25e57d148d7458c7d8e500e8015 0B / 6.72kB 0.2s
+#6 sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 0B / 32B 0.2s
+#6 sha256:8d88150d8d39d54e76cbadcdf20f51ebe9544705d29d172f7a5a82eee829d0f6 0B / 421B 0.2s
+#6 sha256:cbeb9cf2de37f5d05f9c815478bf4f43bdb6b25e57d148d7458c7d8e500e8015 6.72kB / 6.72kB 0.8s done
+#6 sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 32B / 32B 0.8s done
+#6 sha256:8d88150d8d39d54e76cbadcdf20f51ebe9544705d29d172f7a5a82eee829d0f6 421B / 421B 0.9s done
+#6 sha256:03d9e9b7c8820f7aa07af4cfb8f03acd191d9fd0c68e0d0d39c3dd16d91081ee 0B / 422B 0.2s
+#6 sha256:1967dfac1aef429fe595b73e582da126cd85934cd321b2423b66719e905798fe 0B / 113B 0.2s
+#6 sha256:5fbe5ff517c2899a6b2ebf84c25cb455cbabbf2950848140c4d1989bd00178ed 175B / 175B 1.0s done
+#6 sha256:03d9e9b7c8820f7aa07af4cfb8f03acd191d9fd0c68e0d0d39c3dd16d91081ee 422B / 422B 0.3s done
+#6 sha256:16989e86cb872ef29b439df9d36cb9d97e91d32c3b02b05700dfc87e2bde9cb5 0B / 534B 0.2s
+#6 sha256:47c09a44cc1d34c08a8c1154cc63a6bbe73a16c52d8391e216854f226307648e 0B / 5.23kB 0.2s
+#6 sha256:45be61ac369f067acca0d3deaa5071ed5448d03f20c79e93655151ec78b0dbe2 0B / 292B 0.2s
+#6 sha256:1967dfac1aef429fe595b73e582da126cd85934cd321b2423b66719e905798fe 113B / 113B 1.0s done
+#6 sha256:157360aaa2cb537a32eb891fb167996b6d5c709aa82bd23a075e415fdd367d55 0B / 473B 0.2s
+#6 sha256:94d5a50ba9f287908b2a22959740380c701eef139e055fc15cd0ada5e6402cc9 0B / 3.86kB 0.2s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 0B / 255.08MB 0.2s
+#6 sha256:45be61ac369f067acca0d3deaa5071ed5448d03f20c79e93655151ec78b0dbe2 292B / 292B 1.6s done
+#6 sha256:157360aaa2cb537a32eb891fb167996b6d5c709aa82bd23a075e415fdd367d55 473B / 473B 0.9s done
+#6 sha256:94d5a50ba9f287908b2a22959740380c701eef139e055fc15cd0ada5e6402cc9 3.86kB / 3.86kB 1.0s done
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 0B / 44.91MB 0.2s
+#6 sha256:73d4754af284ceca02bf09d74c9713f6226de8647828aa956fe89050f0f41ed4 0B / 3.06kB 0.2s
+#6 sha256:552504b863018b99e9272ea275d93ddd10c06cb69538746531af724fd469fc14 0B / 957B 0.2s
+#6 sha256:73d4754af284ceca02bf09d74c9713f6226de8647828aa956fe89050f0f41ed4 3.06kB / 3.06kB 1.4s done
+#6 sha256:552504b863018b99e9272ea275d93ddd10c06cb69538746531af724fd469fc14 957B / 957B 1.2s done
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 0B / 60.57MB 0.2s
+#6 sha256:8da649d9e3fcf2b1640b55e0a2ce796ddef3e0a7257672f0d1383147a82a18a5 0B / 1.27kB 0.2s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 14.68MB / 255.08MB 3.8s
+#6 sha256:8da649d9e3fcf2b1640b55e0a2ce796ddef3e0a7257672f0d1383147a82a18a5 1.27kB / 1.27kB 2.0s done
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 3.15MB / 44.91MB 3.6s
+#6 sha256:5e93a6aa11f2e884cbc109e562c18756df1ced5e248fbd7385e370d306104b88 0B / 3.37MB 0.2s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 6.29MB / 44.91MB 4.8s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 29.36MB / 255.08MB 5.4s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 9.44MB / 44.91MB 5.6s
+#6 sha256:5e93a6aa11f2e884cbc109e562c18756df1ced5e248fbd7385e370d306104b88 1.05MB / 3.37MB 2.3s
+#6 sha256:5e93a6aa11f2e884cbc109e562c18756df1ced5e248fbd7385e370d306104b88 2.10MB / 3.37MB 2.4s
+#6 sha256:5e93a6aa11f2e884cbc109e562c18756df1ced5e248fbd7385e370d306104b88 3.37MB / 3.37MB 2.7s done
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 12.58MB / 44.91MB 6.3s
+#6 sha256:2b0c0766ac49e857df70b4348df0cdc5d8165a3ace11adfd756f91ae602fbaa6 0B / 244B 0.2s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 2.10MB / 60.57MB 5.4s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 42.99MB / 255.08MB 7.5s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 15.73MB / 44.91MB 7.8s
+#6 sha256:2b0c0766ac49e857df70b4348df0cdc5d8165a3ace11adfd756f91ae602fbaa6 244B / 244B 1.7s done
+#6 sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 0B / 11.54MB 0.2s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 18.36MB / 44.91MB 8.4s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 20.97MB / 44.91MB 9.0s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 5.24MB / 60.57MB 7.8s
+#6 sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 1.05MB / 11.54MB 1.7s
+#6 sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 2.10MB / 11.54MB 2.3s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 24.12MB / 44.91MB 10.5s
+#6 sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 3.15MB / 11.54MB 2.7s
+#6 sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 4.19MB / 11.54MB 3.0s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 56.62MB / 255.08MB 11.6s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 27.26MB / 44.91MB 11.3s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 8.39MB / 60.57MB 9.9s
+#6 sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 5.24MB / 11.54MB 3.5s
+#6 sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 6.29MB / 11.54MB 3.8s
+#6 sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 7.34MB / 11.54MB 4.1s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 30.41MB / 44.91MB 12.0s
+#6 sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 8.39MB / 11.54MB 4.2s
+#6 sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 9.44MB / 11.54MB 4.5s
+#6 sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 10.49MB / 11.54MB 4.8s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 33.55MB / 44.91MB 12.8s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 11.53MB / 60.57MB 11.6s
+#6 sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 11.54MB / 11.54MB 5.3s done
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 0B / 31.42MB 0.2s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 36.70MB / 44.91MB 13.5s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 70.25MB / 255.08MB 14.7s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 39.85MB / 44.91MB 14.3s
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 2.10MB / 31.42MB 1.2s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 14.68MB / 60.57MB 13.4s
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 4.19MB / 31.42MB 2.3s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 42.99MB / 44.91MB 15.6s
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 6.29MB / 31.42MB 2.7s
+#6 sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 44.91MB / 44.91MB 16.2s done
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 8.39MB / 31.42MB 3.2s
+#6 sha256:ea6c70a3b047c724aef0526045df054154447d1b3b7365003d6db34caace1c4d 0B / 1.08MB 0.2s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 17.83MB / 60.57MB 15.2s
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 10.49MB / 31.42MB 3.6s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 83.89MB / 255.08MB 17.4s
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 12.58MB / 31.42MB 3.9s
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 14.68MB / 31.42MB 4.1s
+#6 sha256:ea6c70a3b047c724aef0526045df054154447d1b3b7365003d6db34caace1c4d 1.05MB / 1.08MB 1.1s
+#6 sha256:ea6c70a3b047c724aef0526045df054154447d1b3b7365003d6db34caace1c4d 1.08MB / 1.08MB 1.1s done
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 16.78MB / 31.42MB 4.5s
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 19.92MB / 31.42MB 4.8s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 20.97MB / 60.57MB 16.8s
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 22.02MB / 31.42MB 5.1s
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 24.12MB / 31.42MB 5.9s
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 27.26MB / 31.42MB 6.5s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 97.52MB / 255.08MB 20.4s
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 29.36MB / 31.42MB 7.1s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 24.12MB / 60.57MB 19.5s
+#6 sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 31.42MB / 31.42MB 7.7s done
+#6 extracting sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 111.15MB / 255.08MB 24.6s
+#6 extracting sha256:0bc8ff246cb8ff91066742f8f7ded40397e7aaaa925200b7bec5382d1ffcd6a0 3.3s done
+#6 extracting sha256:ea6c70a3b047c724aef0526045df054154447d1b3b7365003d6db34caace1c4d
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 27.26MB / 60.57MB 23.0s
+#6 extracting sha256:ea6c70a3b047c724aef0526045df054154447d1b3b7365003d6db34caace1c4d 0.4s done
+#6 extracting sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 30.41MB / 60.57MB 24.0s
+#6 extracting sha256:94293398fb1c14513271d708da89cf5e2c2ca374ca26fa54a1dac9bf1e82bf78 1.0s done
+#6 extracting sha256:2b0c0766ac49e857df70b4348df0cdc5d8165a3ace11adfd756f91ae602fbaa6 0.0s done
+#6 extracting sha256:5e93a6aa11f2e884cbc109e562c18756df1ced5e248fbd7385e370d306104b88
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 124.78MB / 255.08MB 26.4s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 33.55MB / 60.57MB 24.4s
+#6 extracting sha256:5e93a6aa11f2e884cbc109e562c18756df1ced5e248fbd7385e370d306104b88 0.3s done
+#6 extracting sha256:8da649d9e3fcf2b1640b55e0a2ce796ddef3e0a7257672f0d1383147a82a18a5 0.0s done
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 36.70MB / 60.57MB 25.5s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 139.46MB / 255.08MB 28.0s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 39.85MB / 60.57MB 26.5s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 42.99MB / 60.57MB 27.6s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 46.14MB / 60.57MB 28.0s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 49.28MB / 60.57MB 28.5s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 154.14MB / 255.08MB 30.4s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 52.43MB / 60.57MB 28.9s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 55.57MB / 60.57MB 29.4s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 58.72MB / 60.57MB 29.8s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 168.82MB / 255.08MB 32.1s
+#6 sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 60.57MB / 60.57MB 30.0s done
+#6 extracting sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 182.45MB / 255.08MB 33.4s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 196.08MB / 255.08MB 35.4s
+#6 extracting sha256:009a5a24a3c2d961ab56bdd2c3b2edb397fed7500eed1b254ea3198911df3464 3.5s done
+#6 extracting sha256:552504b863018b99e9272ea275d93ddd10c06cb69538746531af724fd469fc14
+#6 extracting sha256:552504b863018b99e9272ea275d93ddd10c06cb69538746531af724fd469fc14 0.1s done
+#6 extracting sha256:73d4754af284ceca02bf09d74c9713f6226de8647828aa956fe89050f0f41ed4 0.1s done
+#6 extracting sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 209.72MB / 255.08MB 37.2s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 223.35MB / 255.08MB 39.1s
+#6 extracting sha256:84ea8bc818773d9c6bbe55ac40c8122e7cef5eacd8a17a1538ea848dea32c1c9 4.0s done
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 236.98MB / 255.08MB 40.3s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 251.66MB / 255.08MB 42.3s
+#6 sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 255.08MB / 255.08MB 42.7s done
+#6 extracting sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e
+#6 extracting sha256:8ec8cfb2061cac455f2f411cb1616363aed87381de99c8b624937ce25202e47e 33.4s done
+#6 DONE 79.1s
+
+#6 [1/6] FROM docker.io/apache/airflow:2.7.3-python3.10@sha256:19586e24db101ba0a58e5bd515242b880f6ade6a49ed4a4f622c9746825ec7eb
+#6 extracting sha256:94d5a50ba9f287908b2a22959740380c701eef139e055fc15cd0ada5e6402cc9 0.1s done
+#6 DONE 79.2s
+
+#6 [1/6] FROM docker.io/apache/airflow:2.7.3-python3.10@sha256:19586e24db101ba0a58e5bd515242b880f6ade6a49ed4a4f622c9746825ec7eb
+#6 extracting sha256:157360aaa2cb537a32eb891fb167996b6d5c709aa82bd23a075e415fdd367d55 0.0s done
+#6 extracting sha256:45be61ac369f067acca0d3deaa5071ed5448d03f20c79e93655151ec78b0dbe2 0.0s done
+#6 extracting sha256:47c09a44cc1d34c08a8c1154cc63a6bbe73a16c52d8391e216854f226307648e 0.0s done
+#6 DONE 79.3s
+
+#6 [1/6] FROM docker.io/apache/airflow:2.7.3-python3.10@sha256:19586e24db101ba0a58e5bd515242b880f6ade6a49ed4a4f622c9746825ec7eb
+#6 extracting sha256:16989e86cb872ef29b439df9d36cb9d97e91d32c3b02b05700dfc87e2bde9cb5 0.0s done
+#6 extracting sha256:1967dfac1aef429fe595b73e582da126cd85934cd321b2423b66719e905798fe 0.0s done
+#6 extracting sha256:03d9e9b7c8820f7aa07af4cfb8f03acd191d9fd0c68e0d0d39c3dd16d91081ee 0.0s done
+#6 extracting sha256:8d88150d8d39d54e76cbadcdf20f51ebe9544705d29d172f7a5a82eee829d0f6 0.0s done
+#6 DONE 79.4s
+
+#6 [1/6] FROM docker.io/apache/airflow:2.7.3-python3.10@sha256:19586e24db101ba0a58e5bd515242b880f6ade6a49ed4a4f622c9746825ec7eb
+#6 extracting sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 0.0s done
+#6 extracting sha256:cbeb9cf2de37f5d05f9c815478bf4f43bdb6b25e57d148d7458c7d8e500e8015 0.0s done
+#6 extracting sha256:5fbe5ff517c2899a6b2ebf84c25cb455cbabbf2950848140c4d1989bd00178ed 0.0s done
+#6 DONE 79.5s
+
+#7 [2/6] RUN apt-get update && apt-get install -y --no-install-recommends     curl     wget     netcat-openbsd     postgresql-client     default-jdk     && rm -rf /var/lib/apt/lists/*
+#7 0.521 Get:1 http://deb.debian.org/debian bullseye InRelease [75.1 kB]
+#7 0.627 Get:2 http://deb.debian.org/debian-security bullseye-security InRelease [27.2 kB]
+#7 0.672 Get:3 http://deb.debian.org/debian bullseye-updates InRelease [44.0 kB]
+#7 0.828 Get:4 http://deb.debian.org/debian bullseye/main amd64 Packages [8066 kB]
+#7 1.097 Get:5 https://apt.postgresql.org/pub/repos/apt bullseye-pgdg InRelease [107 kB]
+#7 1.171 Get:6 https://packages.microsoft.com/debian/11/prod bullseye InRelease [3650 B]
+#7 1.504 Get:7 https://packages.microsoft.com/debian/11/prod bullseye/main arm64 Packages [63.8 kB]
+#7 1.638 Get:8 https://packages.microsoft.com/debian/11/prod bullseye/main all Packages [1444 B]
+#7 1.646 Get:9 https://packages.microsoft.com/debian/11/prod bullseye/main armhf Packages [42.0 kB]
+#7 1.675 Get:10 https://packages.microsoft.com/debian/11/prod bullseye/main amd64 Packages [219 kB]
+#7 1.741 Get:11 https://apt.postgresql.org/pub/repos/apt bullseye-pgdg/main amd64 Packages [406 kB]
+#7 3.389 Get:12 http://deb.debian.org/debian-security bullseye-security/main amd64 Packages [436 kB]
+#7 3.573 Get:13 http://deb.debian.org/debian bullseye-updates/main amd64 Packages [18.8 kB]
+#7 4.504 Fetched 9510 kB in 4s (2272 kB/s)
+#7 4.504 Reading package lists...
+#7 5.400 Reading package lists...
+#7 6.116 Building dependency tree...
+#7 6.273 Reading state information...
+#7 6.472 netcat-openbsd is already the newest version (1.217-3).
+#7 6.472 netcat-openbsd set to manually installed.
+#7 6.472 The following package was automatically installed and is no longer required:
+#7 6.472   postgresql-client-16
+#7 6.472 Use 'apt autoremove' to remove it.
+#7 6.472 The following additional packages will be installed:
+#7 6.472   ca-certificates-java default-jdk-headless default-jre default-jre-headless
+#7 6.472   fontconfig-config fonts-dejavu-core java-common libasound2 libasound2-data
+#7 6.472   libavahi-client3 libavahi-common-data libavahi-common3 libcups2 libcurl4
+#7 6.472   libdbus-1-3 libdrm-amdgpu1 libdrm-common libdrm-intel1 libdrm-nouveau2
+#7 6.473   libdrm-radeon1 libdrm2 libelf1 libfontconfig1 libfreetype6 libgif7 libgl1
+#7 6.473   libgl1-mesa-dri libglapi-mesa libglib2.0-0 libglvnd0 libglx-mesa0 libglx0
+#7 6.473   libgraphite2-3 libharfbuzz0b libjpeg62-turbo liblcms2-2 libllvm11 libnspr4
+#7 6.473   libnss3 libpciaccess0 libpcsclite1 libpng16-16 libpq5 libsensors-config
+#7 6.473   libsensors5 libvulkan1 libx11-6 libx11-data libx11-xcb1 libxau6
+#7 6.473   libxcb-dri2-0 libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-shm0
+#7 6.473   libxcb-sync1 libxcb-xfixes0 libxcb1 libxdamage1 libxdmcp6 libxext6
+#7 6.473   libxfixes3 libxi6 libxrender1 libxshmfence1 libxtst6 libxxf86vm1 libz3-4
+#7 6.473   openjdk-11-jdk openjdk-11-jdk-headless openjdk-11-jre
+#7 6.474   openjdk-11-jre-headless postgresql-client-18 ucf x11-common
+#7 6.475 Suggested packages:
+#7 6.475   libasound2-plugins alsa-utils cups-common liblcms2-utils pciutils pcscd
+#7 6.475   libpq-oauth lm-sensors openjdk-11-demo openjdk-11-source visualvm
+#7 6.475   libnss-mdns fonts-dejavu-extra fonts-ipafont-gothic fonts-ipafont-mincho
+#7 6.475   fonts-wqy-microhei | fonts-wqy-zenhei fonts-indic postgresql-18
+#7 6.475   postgresql-doc-18
+#7 6.475 Recommended packages:
+#7 6.475   alsa-ucm-conf alsa-topology-conf dbus libglib2.0-data shared-mime-info
+#7 6.475   xdg-user-dirs mesa-vulkan-drivers | vulkan-icd libxt-dev
+#7 6.475   libatk-wrapper-java-jni fonts-dejavu-extra
+#7 6.782 The following NEW packages will be installed:
+#7 6.782   ca-certificates-java default-jdk default-jdk-headless default-jre
+#7 6.782   default-jre-headless fontconfig-config fonts-dejavu-core java-common
+#7 6.782   libasound2 libasound2-data libavahi-client3 libavahi-common-data
+#7 6.782   libavahi-common3 libcups2 libdbus-1-3 libdrm-amdgpu1 libdrm-common
+#7 6.782   libdrm-intel1 libdrm-nouveau2 libdrm-radeon1 libdrm2 libelf1 libfontconfig1
+#7 6.783   libfreetype6 libgif7 libgl1 libgl1-mesa-dri libglapi-mesa libglib2.0-0
+#7 6.783   libglvnd0 libglx-mesa0 libglx0 libgraphite2-3 libharfbuzz0b libjpeg62-turbo
+#7 6.783   liblcms2-2 libllvm11 libnspr4 libnss3 libpciaccess0 libpcsclite1 libpng16-16
+#7 6.783   libsensors-config libsensors5 libvulkan1 libx11-6 libx11-data libx11-xcb1
+#7 6.783   libxau6 libxcb-dri2-0 libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-shm0
+#7 6.783   libxcb-sync1 libxcb-xfixes0 libxcb1 libxdamage1 libxdmcp6 libxext6
+#7 6.783   libxfixes3 libxi6 libxrender1 libxshmfence1 libxtst6 libxxf86vm1 libz3-4
+#7 6.783   openjdk-11-jdk openjdk-11-jdk-headless openjdk-11-jre
+#7 6.784   openjdk-11-jre-headless postgresql-client-18 ucf wget x11-common
+#7 6.785 The following packages will be upgraded:
+#7 6.786   curl libcurl4 libpq5 postgresql-client
+#7 6.969 4 upgraded, 75 newly installed, 0 to remove and 66 not upgraded.
+#7 6.969 Need to get 163 MB of archives.
+#7 6.969 After this operation, 448 MB of additional disk space will be used.
+#7 6.969 Get:1 http://deb.debian.org/debian-security bullseye-security/main amd64 ucf all 3.0043+deb11u2 [74.3 kB]
+#7 7.106 Get:2 http://deb.debian.org/debian-security bullseye-security/main amd64 wget amd64 1.21-1+deb11u2 [964 kB]
+#7 7.384 Get:3 http://deb.debian.org/debian-security bullseye-security/main amd64 ca-certificates-java all 20230710~deb12u1~deb11u1 [16.8 kB]
+#7 7.396 Get:4 http://deb.debian.org/debian-security bullseye-security/main amd64 curl amd64 7.74.0-1.3+deb11u15 [272 kB]
+#7 7.438 Get:5 http://deb.debian.org/debian-security bullseye-security/main amd64 libcurl4 amd64 7.74.0-1.3+deb11u15 [347 kB]
+#7 7.472 Get:6 http://deb.debian.org/debian bullseye/main amd64 java-common all 0.72 [14.5 kB]
+#7 7.473 Get:7 http://deb.debian.org/debian-security bullseye-security/main amd64 libavahi-common-data amd64 0.8-5+deb11u3 [124 kB]
+#7 7.487 Get:8 http://deb.debian.org/debian-security bullseye-security/main amd64 libavahi-common3 amd64 0.8-5+deb11u3 [59.0 kB]
+#7 7.489 Get:9 http://deb.debian.org/debian bullseye/main amd64 libdbus-1-3 amd64 1.12.28-0+deb11u1 [223 kB]
+#7 7.520 Get:10 http://deb.debian.org/debian-security bullseye-security/main amd64 libavahi-client3 amd64 0.8-5+deb11u3 [62.7 kB]
+#7 7.533 Get:11 http://deb.debian.org/debian-security bullseye-security/main amd64 libcups2 amd64 2.3.3op2-3+deb11u10 [351 kB]
+#7 7.597 Get:12 http://deb.debian.org/debian-security bullseye-security/main amd64 libpng16-16 amd64 1.6.37-3+deb11u1 [295 kB]
+#7 7.655 Get:13 http://deb.debian.org/debian-security bullseye-security/main amd64 libfreetype6 amd64 2.10.4+dfsg-1+deb11u2 [418 kB]
+#7 7.762 Get:14 http://deb.debian.org/debian bullseye/main amd64 fonts-dejavu-core all 2.37-2 [1069 kB]
+#7 7.979 Get:15 https://apt.postgresql.org/pub/repos/apt bullseye-pgdg/main amd64 libpq5 amd64 18.1-1.pgdg11+2 [246 kB]
+#7 8.653 Get:16 http://deb.debian.org/debian bullseye/main amd64 fontconfig-config all 2.13.1-4.2 [281 kB]
+#7 8.688 Get:17 http://deb.debian.org/debian bullseye/main amd64 libfontconfig1 amd64 2.13.1-4.2 [347 kB]
+#7 8.722 Get:18 http://deb.debian.org/debian bullseye/main amd64 liblcms2-2 amd64 2.12~rc1-2 [150 kB]
+#7 8.751 Get:19 http://deb.debian.org/debian bullseye/main amd64 libjpeg62-turbo amd64 1:2.0.6-4 [151 kB]
+#7 8.891 Get:20 http://deb.debian.org/debian bullseye/main amd64 libnspr4 amd64 2:4.29-1 [112 kB]
+#7 8.899 Get:21 http://deb.debian.org/debian-security bullseye-security/main amd64 libnss3 amd64 2:3.61-1+deb11u4 [1304 kB]
+#7 8.713 Get:22 http://deb.debian.org/debian bullseye/main amd64 libasound2-data all 1.2.4-1.1 [38.2 kB]
+#7 8.779 Get:23 http://deb.debian.org/debian bullseye/main amd64 libasound2 amd64 1.2.4-1.1 [356 kB]
+#7 9.015 Get:24 http://deb.debian.org/debian-security bullseye-security/main amd64 libglib2.0-0 amd64 2.66.8-1+deb11u7 [1377 kB]
+#7 9.285 Get:25 https://apt.postgresql.org/pub/repos/apt bullseye-pgdg/main amd64 postgresql-client-18 amd64 18.1-1.pgdg11+2 [2096 kB]
+#7 9.452 Get:26 http://deb.debian.org/debian bullseye/main amd64 libgraphite2-3 amd64 1.3.14-1 [81.2 kB]
+#7 9.455 Get:27 http://deb.debian.org/debian bullseye/main amd64 libharfbuzz0b amd64 2.7.4-1 [1471 kB]
+#7 9.777 Get:28 http://deb.debian.org/debian bullseye/main amd64 libpcsclite1 amd64 1.9.1-1 [60.2 kB]
+#7 9.779 Get:29 http://deb.debian.org/debian-security bullseye-security/main amd64 openjdk-11-jre-headless amd64 11.0.29+6-1~deb11u1 [38.3 MB]
+#7 11.75 Get:30 https://apt.postgresql.org/pub/repos/apt bullseye-pgdg/main amd64 postgresql-client all 18+287.pgdg11+1 [72.4 kB]
+#7 17.38 Get:31 http://deb.debian.org/debian bullseye/main amd64 default-jre-headless amd64 2:1.11-72 [10.9 kB]
+#7 17.39 Get:32 http://deb.debian.org/debian bullseye/main amd64 libglvnd0 amd64 1.3.2-1 [53.6 kB]
+#7 17.39 Get:33 http://deb.debian.org/debian bullseye/main amd64 libxau6 amd64 1:1.0.9-1 [19.7 kB]
+#7 17.42 Get:34 http://deb.debian.org/debian bullseye/main amd64 libxdmcp6 amd64 1:1.1.2-3 [26.3 kB]
+#7 17.42 Get:35 http://deb.debian.org/debian bullseye/main amd64 libxcb1 amd64 1.14-3 [140 kB]
+#7 17.49 Get:36 http://deb.debian.org/debian bullseye/main amd64 libx11-data all 2:1.7.2-1+deb11u2 [311 kB]
+#7 17.98 Get:37 http://deb.debian.org/debian bullseye/main amd64 libx11-6 amd64 2:1.7.2-1+deb11u2 [772 kB]
+#7 18.44 Get:38 http://deb.debian.org/debian bullseye/main amd64 libdrm-common all 2.4.104-1 [14.9 kB]
+#7 18.45 Get:39 http://deb.debian.org/debian bullseye/main amd64 libdrm2 amd64 2.4.104-1 [41.5 kB]
+#7 18.46 Get:40 http://deb.debian.org/debian bullseye/main amd64 libglapi-mesa amd64 20.3.5-1 [71.7 kB]
+#7 18.56 Get:41 http://deb.debian.org/debian bullseye/main amd64 libx11-xcb1 amd64 2:1.7.2-1+deb11u2 [204 kB]
+#7 18.66 Get:42 http://deb.debian.org/debian bullseye/main amd64 libxcb-dri2-0 amd64 1.14-3 [103 kB]
+#7 18.79 Get:43 http://deb.debian.org/debian bullseye/main amd64 libxcb-dri3-0 amd64 1.14-3 [102 kB]
+#7 18.93 Get:44 http://deb.debian.org/debian bullseye/main amd64 libxcb-glx0 amd64 1.14-3 [118 kB]
+#7 19.09 Get:45 http://deb.debian.org/debian bullseye/main amd64 libxcb-present0 amd64 1.14-3 [101 kB]
+#7 19.19 Get:46 http://deb.debian.org/debian bullseye/main amd64 libxcb-shm0 amd64 1.14-3 [101 kB]
+#7 19.20 Get:47 http://deb.debian.org/debian bullseye/main amd64 libxcb-sync1 amd64 1.14-3 [105 kB]
+#7 19.23 Get:48 http://deb.debian.org/debian bullseye/main amd64 libxcb-xfixes0 amd64 1.14-3 [105 kB]
+#7 19.24 Get:49 http://deb.debian.org/debian bullseye/main amd64 libxdamage1 amd64 1:1.1.5-2 [15.7 kB]
+#7 19.24 Get:50 http://deb.debian.org/debian bullseye/main amd64 libxext6 amd64 2:1.3.3-1.1 [52.7 kB]
+#7 19.25 Get:51 http://deb.debian.org/debian bullseye/main amd64 libxfixes3 amd64 1:5.0.3-2 [22.1 kB]
+#7 19.26 Get:52 http://deb.debian.org/debian bullseye/main amd64 libxshmfence1 amd64 1.3-1 [8820 B]
+#7 19.26 Get:53 http://deb.debian.org/debian bullseye/main amd64 libxxf86vm1 amd64 1:1.1.4-1+b2 [20.8 kB]
+#7 19.26 Get:54 http://deb.debian.org/debian bullseye/main amd64 libdrm-amdgpu1 amd64 2.4.104-1 [28.5 kB]
+#7 19.27 Get:55 http://deb.debian.org/debian bullseye/main amd64 libpciaccess0 amd64 0.16-1 [53.6 kB]
+#7 19.34 Get:56 http://deb.debian.org/debian bullseye/main amd64 libdrm-intel1 amd64 2.4.104-1 [71.8 kB]
+#7 19.35 Get:57 http://deb.debian.org/debian bullseye/main amd64 libdrm-nouveau2 amd64 2.4.104-1 [26.8 kB]
+#7 19.35 Get:58 http://deb.debian.org/debian bullseye/main amd64 libdrm-radeon1 amd64 2.4.104-1 [30.2 kB]
+#7 19.36 Get:59 http://deb.debian.org/debian bullseye/main amd64 libelf1 amd64 0.183-1 [165 kB]
+#7 19.54 Get:60 http://deb.debian.org/debian bullseye/main amd64 libz3-4 amd64 4.8.10-1 [6949 kB]
+#7 22.91 Get:61 http://deb.debian.org/debian bullseye/main amd64 libllvm11 amd64 1:11.0.1-2 [17.9 MB]
+#7 31.27 Get:62 http://deb.debian.org/debian bullseye/main amd64 libsensors-config all 1:3.6.0-7 [32.3 kB]
+#7 31.27 Get:63 http://deb.debian.org/debian bullseye/main amd64 libsensors5 amd64 1:3.6.0-7 [52.3 kB]
+#7 31.27 Get:64 http://deb.debian.org/debian bullseye/main amd64 libvulkan1 amd64 1.2.162.0-1 [103 kB]
+#7 31.32 Get:65 http://deb.debian.org/debian bullseye/main amd64 libgl1-mesa-dri amd64 20.3.5-1 [9633 kB]
+#7 36.71 Get:66 http://deb.debian.org/debian bullseye/main amd64 libglx-mesa0 amd64 20.3.5-1 [186 kB]
+#7 36.81 Get:67 http://deb.debian.org/debian bullseye/main amd64 libglx0 amd64 1.3.2-1 [35.7 kB]
+#7 36.82 Get:68 http://deb.debian.org/debian bullseye/main amd64 libgl1 amd64 1.3.2-1 [89.5 kB]
+#7 36.93 Get:69 http://deb.debian.org/debian bullseye/main amd64 libgif7 amd64 5.1.9-2 [45.1 kB]
+#7 36.99 Get:70 http://deb.debian.org/debian bullseye/main amd64 libxi6 amd64 2:1.7.10-1 [83.4 kB]
+#7 37.00 Get:71 http://deb.debian.org/debian bullseye/main amd64 libxrender1 amd64 1:0.9.10-1 [33.0 kB]
+#7 37.00 Get:72 http://deb.debian.org/debian bullseye/main amd64 x11-common all 1:7.7+22 [252 kB]
+#7 37.16 Get:73 http://deb.debian.org/debian bullseye/main amd64 libxtst6 amd64 2:1.2.3-1 [27.8 kB]
+#7 37.17 Get:74 http://deb.debian.org/debian-security bullseye-security/main amd64 openjdk-11-jre amd64 11.0.29+6-1~deb11u1 [194 kB]
+#7 37.24 Get:75 http://deb.debian.org/debian bullseye/main amd64 default-jre amd64 2:1.11-72 [1044 B]
+#7 37.30 Get:76 http://deb.debian.org/debian-security bullseye-security/main amd64 openjdk-11-jdk-headless amd64 11.0.29+6-1~deb11u1 [73.7 MB]
+#7 46.63 Get:77 http://deb.debian.org/debian bullseye/main amd64 default-jdk-headless amd64 2:1.11-72 [1100 B]
+#7 46.63 Get:78 http://deb.debian.org/debian-security bullseye-security/main amd64 openjdk-11-jdk amd64 11.0.29+6-1~deb11u1 [13.5 kB]
+#7 46.63 Get:79 http://deb.debian.org/debian bullseye/main amd64 default-jdk amd64 2:1.11-72 [1056 B]
+#7 48.24 Preconfiguring packages ...
+#7 48.33 Fetched 163 MB in 41s (3992 kB/s)
+#7 48.37 Selecting previously unselected package ucf.
+#7 48.37 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 12144 files and directories currently installed.)
+#7 48.39 Preparing to unpack .../00-ucf_3.0043+deb11u2_all.deb ...
+#7 48.40 Moving old data out of the way
+#7 48.40 Unpacking ucf (3.0043+deb11u2) ...
+#7 48.45 Selecting previously unselected package wget.
+#7 48.45 Preparing to unpack .../01-wget_1.21-1+deb11u2_amd64.deb ...
+#7 48.46 Unpacking wget (1.21-1+deb11u2) ...
+#7 48.56 Selecting previously unselected package ca-certificates-java.
+#7 48.57 Preparing to unpack .../02-ca-certificates-java_20230710~deb12u1~deb11u1_all.deb ...
+#7 48.57 Unpacking ca-certificates-java (20230710~deb12u1~deb11u1) ...
+#7 48.63 Preparing to unpack .../03-curl_7.74.0-1.3+deb11u15_amd64.deb ...
+#7 48.64 Unpacking curl (7.74.0-1.3+deb11u15) over (7.74.0-1.3+deb11u10) ...
+#7 48.71 Preparing to unpack .../04-libcurl4_7.74.0-1.3+deb11u15_amd64.deb ...
+#7 48.73 Unpacking libcurl4:amd64 (7.74.0-1.3+deb11u15) over (7.74.0-1.3+deb11u10) ...
+#7 48.81 Selecting previously unselected package java-common.
+#7 48.82 Preparing to unpack .../05-java-common_0.72_all.deb ...
+#7 48.82 Unpacking java-common (0.72) ...
+#7 48.87 Selecting previously unselected package libavahi-common-data:amd64.
+#7 48.87 Preparing to unpack .../06-libavahi-common-data_0.8-5+deb11u3_amd64.deb ...
+#7 48.88 Unpacking libavahi-common-data:amd64 (0.8-5+deb11u3) ...
+#7 48.94 Selecting previously unselected package libavahi-common3:amd64.
+#7 48.94 Preparing to unpack .../07-libavahi-common3_0.8-5+deb11u3_amd64.deb ...
+#7 48.95 Unpacking libavahi-common3:amd64 (0.8-5+deb11u3) ...
+#7 49.01 Selecting previously unselected package libdbus-1-3:amd64.
+#7 49.01 Preparing to unpack .../08-libdbus-1-3_1.12.28-0+deb11u1_amd64.deb ...
+#7 49.01 Unpacking libdbus-1-3:amd64 (1.12.28-0+deb11u1) ...
+#7 49.08 Selecting previously unselected package libavahi-client3:amd64.
+#7 49.08 Preparing to unpack .../09-libavahi-client3_0.8-5+deb11u3_amd64.deb ...
+#7 49.09 Unpacking libavahi-client3:amd64 (0.8-5+deb11u3) ...
+#7 49.14 Selecting previously unselected package libcups2:amd64.
+#7 49.14 Preparing to unpack .../10-libcups2_2.3.3op2-3+deb11u10_amd64.deb ...
+#7 49.14 Unpacking libcups2:amd64 (2.3.3op2-3+deb11u10) ...
+#7 49.21 Selecting previously unselected package libpng16-16:amd64.
+#7 49.22 Preparing to unpack .../11-libpng16-16_1.6.37-3+deb11u1_amd64.deb ...
+#7 49.22 Unpacking libpng16-16:amd64 (1.6.37-3+deb11u1) ...
+#7 49.28 Selecting previously unselected package libfreetype6:amd64.
+#7 49.28 Preparing to unpack .../12-libfreetype6_2.10.4+dfsg-1+deb11u2_amd64.deb ...
+#7 49.29 Unpacking libfreetype6:amd64 (2.10.4+dfsg-1+deb11u2) ...
+#7 49.35 Selecting previously unselected package fonts-dejavu-core.
+#7 49.35 Preparing to unpack .../13-fonts-dejavu-core_2.37-2_all.deb ...
+#7 49.35 Unpacking fonts-dejavu-core (2.37-2) ...
+#7 49.51 Selecting previously unselected package fontconfig-config.
+#7 49.51 Preparing to unpack .../14-fontconfig-config_2.13.1-4.2_all.deb ...
+#7 49.75 Unpacking fontconfig-config (2.13.1-4.2) ...
+#7 49.85 Selecting previously unselected package libfontconfig1:amd64.
+#7 49.85 Preparing to unpack .../15-libfontconfig1_2.13.1-4.2_amd64.deb ...
+#7 49.86 Unpacking libfontconfig1:amd64 (2.13.1-4.2) ...
+#7 49.92 Selecting previously unselected package liblcms2-2:amd64.
+#7 49.92 Preparing to unpack .../16-liblcms2-2_2.12~rc1-2_amd64.deb ...
+#7 49.93 Unpacking liblcms2-2:amd64 (2.12~rc1-2) ...
+#7 49.99 Selecting previously unselected package libjpeg62-turbo:amd64.
+#7 49.99 Preparing to unpack .../17-libjpeg62-turbo_1%3a2.0.6-4_amd64.deb ...
+#7 50.00 Unpacking libjpeg62-turbo:amd64 (1:2.0.6-4) ...
+#7 50.05 Selecting previously unselected package libnspr4:amd64.
+#7 50.05 Preparing to unpack .../18-libnspr4_2%3a4.29-1_amd64.deb ...
+#7 50.05 Unpacking libnspr4:amd64 (2:4.29-1) ...
+#7 50.10 Selecting previously unselected package libnss3:amd64.
+#7 50.10 Preparing to unpack .../19-libnss3_2%3a3.61-1+deb11u4_amd64.deb ...
+#7 50.10 Unpacking libnss3:amd64 (2:3.61-1+deb11u4) ...
+#7 50.26 Selecting previously unselected package libasound2-data.
+#7 50.26 Preparing to unpack .../20-libasound2-data_1.2.4-1.1_all.deb ...
+#7 50.26 Unpacking libasound2-data (1.2.4-1.1) ...
+#7 50.32 Selecting previously unselected package libasound2:amd64.
+#7 50.32 Preparing to unpack .../21-libasound2_1.2.4-1.1_amd64.deb ...
+#7 50.33 Unpacking libasound2:amd64 (1.2.4-1.1) ...
+#7 50.40 Selecting previously unselected package libglib2.0-0:amd64.
+#7 50.40 Preparing to unpack .../22-libglib2.0-0_2.66.8-1+deb11u7_amd64.deb ...
+#7 50.40 Unpacking libglib2.0-0:amd64 (2.66.8-1+deb11u7) ...
+#7 50.56 Selecting previously unselected package libgraphite2-3:amd64.
+#7 50.56 Preparing to unpack .../23-libgraphite2-3_1.3.14-1_amd64.deb ...
+#7 50.56 Unpacking libgraphite2-3:amd64 (1.3.14-1) ...
+#7 50.61 Selecting previously unselected package libharfbuzz0b:amd64.
+#7 50.61 Preparing to unpack .../24-libharfbuzz0b_2.7.4-1_amd64.deb ...
+#7 50.62 Unpacking libharfbuzz0b:amd64 (2.7.4-1) ...
+#7 50.68 Selecting previously unselected package libpcsclite1:amd64.
+#7 50.69 Preparing to unpack .../25-libpcsclite1_1.9.1-1_amd64.deb ...
+#7 50.69 Unpacking libpcsclite1:amd64 (1.9.1-1) ...
+#7 50.73 Selecting previously unselected package openjdk-11-jre-headless:amd64.
+#7 50.73 Preparing to unpack .../26-openjdk-11-jre-headless_11.0.29+6-1~deb11u1_amd64.deb ...
+#7 50.74 Unpacking openjdk-11-jre-headless:amd64 (11.0.29+6-1~deb11u1) ...
+#7 54.03 Selecting previously unselected package default-jre-headless.
+#7 54.03 Preparing to unpack .../27-default-jre-headless_2%3a1.11-72_amd64.deb ...
+#7 54.04 Unpacking default-jre-headless (2:1.11-72) ...
+#7 54.08 Selecting previously unselected package libglvnd0:amd64.
+#7 54.08 Preparing to unpack .../28-libglvnd0_1.3.2-1_amd64.deb ...
+#7 54.08 Unpacking libglvnd0:amd64 (1.3.2-1) ...
+#7 54.14 Selecting previously unselected package libxau6:amd64.
+#7 54.14 Preparing to unpack .../29-libxau6_1%3a1.0.9-1_amd64.deb ...
+#7 54.15 Unpacking libxau6:amd64 (1:1.0.9-1) ...
+#7 54.19 Selecting previously unselected package libxdmcp6:amd64.
+#7 54.19 Preparing to unpack .../30-libxdmcp6_1%3a1.1.2-3_amd64.deb ...
+#7 54.19 Unpacking libxdmcp6:amd64 (1:1.1.2-3) ...
+#7 54.24 Selecting previously unselected package libxcb1:amd64.
+#7 54.24 Preparing to unpack .../31-libxcb1_1.14-3_amd64.deb ...
+#7 54.24 Unpacking libxcb1:amd64 (1.14-3) ...
+#7 54.28 Selecting previously unselected package libx11-data.
+#7 54.28 Preparing to unpack .../32-libx11-data_2%3a1.7.2-1+deb11u2_all.deb ...
+#7 54.29 Unpacking libx11-data (2:1.7.2-1+deb11u2) ...
+#7 54.42 Selecting previously unselected package libx11-6:amd64.
+#7 54.43 Preparing to unpack .../33-libx11-6_2%3a1.7.2-1+deb11u2_amd64.deb ...
+#7 54.43 Unpacking libx11-6:amd64 (2:1.7.2-1+deb11u2) ...
+#7 54.51 Selecting previously unselected package libdrm-common.
+#7 54.52 Preparing to unpack .../34-libdrm-common_2.4.104-1_all.deb ...
+#7 54.52 Unpacking libdrm-common (2.4.104-1) ...
+#7 54.56 Selecting previously unselected package libdrm2:amd64.
+#7 54.56 Preparing to unpack .../35-libdrm2_2.4.104-1_amd64.deb ...
+#7 54.57 Unpacking libdrm2:amd64 (2.4.104-1) ...
+#7 54.60 Selecting previously unselected package libglapi-mesa:amd64.
+#7 54.61 Preparing to unpack .../36-libglapi-mesa_20.3.5-1_amd64.deb ...
+#7 54.61 Unpacking libglapi-mesa:amd64 (20.3.5-1) ...
+#7 54.66 Selecting previously unselected package libx11-xcb1:amd64.
+#7 54.66 Preparing to unpack .../37-libx11-xcb1_2%3a1.7.2-1+deb11u2_amd64.deb ...
+#7 54.66 Unpacking libx11-xcb1:amd64 (2:1.7.2-1+deb11u2) ...
+#7 54.71 Selecting previously unselected package libxcb-dri2-0:amd64.
+#7 54.71 Preparing to unpack .../38-libxcb-dri2-0_1.14-3_amd64.deb ...
+#7 54.71 Unpacking libxcb-dri2-0:amd64 (1.14-3) ...
+#7 54.76 Selecting previously unselected package libxcb-dri3-0:amd64.
+#7 54.76 Preparing to unpack .../39-libxcb-dri3-0_1.14-3_amd64.deb ...
+#7 54.76 Unpacking libxcb-dri3-0:amd64 (1.14-3) ...
+#7 54.80 Selecting previously unselected package libxcb-glx0:amd64.
+#7 54.81 Preparing to unpack .../40-libxcb-glx0_1.14-3_amd64.deb ...
+#7 54.81 Unpacking libxcb-glx0:amd64 (1.14-3) ...
+#7 54.85 Selecting previously unselected package libxcb-present0:amd64.
+#7 54.86 Preparing to unpack .../41-libxcb-present0_1.14-3_amd64.deb ...
+#7 54.86 Unpacking libxcb-present0:amd64 (1.14-3) ...
+#7 54.90 Selecting previously unselected package libxcb-shm0:amd64.
+#7 54.90 Preparing to unpack .../42-libxcb-shm0_1.14-3_amd64.deb ...
+#7 54.91 Unpacking libxcb-shm0:amd64 (1.14-3) ...
+#7 54.95 Selecting previously unselected package libxcb-sync1:amd64.
+#7 54.95 Preparing to unpack .../43-libxcb-sync1_1.14-3_amd64.deb ...
+#7 54.96 Unpacking libxcb-sync1:amd64 (1.14-3) ...
+#7 55.00 Selecting previously unselected package libxcb-xfixes0:amd64.
+#7 55.00 Preparing to unpack .../44-libxcb-xfixes0_1.14-3_amd64.deb ...
+#7 55.01 Unpacking libxcb-xfixes0:amd64 (1.14-3) ...
+#7 55.05 Selecting previously unselected package libxdamage1:amd64.
+#7 55.05 Preparing to unpack .../45-libxdamage1_1%3a1.1.5-2_amd64.deb ...
+#7 55.06 Unpacking libxdamage1:amd64 (1:1.1.5-2) ...
+#7 55.09 Selecting previously unselected package libxext6:amd64.
+#7 55.10 Preparing to unpack .../46-libxext6_2%3a1.3.3-1.1_amd64.deb ...
+#7 55.10 Unpacking libxext6:amd64 (2:1.3.3-1.1) ...
+#7 55.14 Selecting previously unselected package libxfixes3:amd64.
+#7 55.14 Preparing to unpack .../47-libxfixes3_1%3a5.0.3-2_amd64.deb ...
+#7 55.15 Unpacking libxfixes3:amd64 (1:5.0.3-2) ...
+#7 55.19 Selecting previously unselected package libxshmfence1:amd64.
+#7 55.19 Preparing to unpack .../48-libxshmfence1_1.3-1_amd64.deb ...
+#7 55.19 Unpacking libxshmfence1:amd64 (1.3-1) ...
+#7 55.23 Selecting previously unselected package libxxf86vm1:amd64.
+#7 55.23 Preparing to unpack .../49-libxxf86vm1_1%3a1.1.4-1+b2_amd64.deb ...
+#7 55.24 Unpacking libxxf86vm1:amd64 (1:1.1.4-1+b2) ...
+#7 55.28 Selecting previously unselected package libdrm-amdgpu1:amd64.
+#7 55.28 Preparing to unpack .../50-libdrm-amdgpu1_2.4.104-1_amd64.deb ...
+#7 55.28 Unpacking libdrm-amdgpu1:amd64 (2.4.104-1) ...
+#7 55.32 Selecting previously unselected package libpciaccess0:amd64.
+#7 55.32 Preparing to unpack .../51-libpciaccess0_0.16-1_amd64.deb ...
+#7 55.33 Unpacking libpciaccess0:amd64 (0.16-1) ...
+#7 55.37 Selecting previously unselected package libdrm-intel1:amd64.
+#7 55.37 Preparing to unpack .../52-libdrm-intel1_2.4.104-1_amd64.deb ...
+#7 55.37 Unpacking libdrm-intel1:amd64 (2.4.104-1) ...
+#7 55.41 Selecting previously unselected package libdrm-nouveau2:amd64.
+#7 55.42 Preparing to unpack .../53-libdrm-nouveau2_2.4.104-1_amd64.deb ...
+#7 55.42 Unpacking libdrm-nouveau2:amd64 (2.4.104-1) ...
+#7 55.46 Selecting previously unselected package libdrm-radeon1:amd64.
+#7 55.46 Preparing to unpack .../54-libdrm-radeon1_2.4.104-1_amd64.deb ...
+#7 55.47 Unpacking libdrm-radeon1:amd64 (2.4.104-1) ...
+#7 55.50 Selecting previously unselected package libelf1:amd64.
+#7 55.51 Preparing to unpack .../55-libelf1_0.183-1_amd64.deb ...
+#7 55.51 Unpacking libelf1:amd64 (0.183-1) ...
+#7 55.56 Selecting previously unselected package libz3-4:amd64.
+#7 55.56 Preparing to unpack .../56-libz3-4_4.8.10-1_amd64.deb ...
+#7 55.56 Unpacking libz3-4:amd64 (4.8.10-1) ...
+#7 56.09 Selecting previously unselected package libllvm11:amd64.
+#7 56.09 Preparing to unpack .../57-libllvm11_1%3a11.0.1-2_amd64.deb ...
+#7 56.09 Unpacking libllvm11:amd64 (1:11.0.1-2) ...
+#7 57.48 Selecting previously unselected package libsensors-config.
+#7 57.48 Preparing to unpack .../58-libsensors-config_1%3a3.6.0-7_all.deb ...
+#7 57.49 Unpacking libsensors-config (1:3.6.0-7) ...
+#7 57.53 Selecting previously unselected package libsensors5:amd64.
+#7 57.53 Preparing to unpack .../59-libsensors5_1%3a3.6.0-7_amd64.deb ...
+#7 57.58 Unpacking libsensors5:amd64 (1:3.6.0-7) ...
+#7 57.64 Selecting previously unselected package libvulkan1:amd64.
+#7 57.64 Preparing to unpack .../60-libvulkan1_1.2.162.0-1_amd64.deb ...
+#7 57.64 Unpacking libvulkan1:amd64 (1.2.162.0-1) ...
+#7 57.70 Selecting previously unselected package libgl1-mesa-dri:amd64.
+#7 57.70 Preparing to unpack .../61-libgl1-mesa-dri_20.3.5-1_amd64.deb ...
+#7 57.71 Unpacking libgl1-mesa-dri:amd64 (20.3.5-1) ...
+#7 58.46 Selecting previously unselected package libglx-mesa0:amd64.
+#7 58.46 Preparing to unpack .../62-libglx-mesa0_20.3.5-1_amd64.deb ...
+#7 58.46 Unpacking libglx-mesa0:amd64 (20.3.5-1) ...
+#7 58.52 Selecting previously unselected package libglx0:amd64.
+#7 58.52 Preparing to unpack .../63-libglx0_1.3.2-1_amd64.deb ...
+#7 58.52 Unpacking libglx0:amd64 (1.3.2-1) ...
+#7 58.56 Selecting previously unselected package libgl1:amd64.
+#7 58.57 Preparing to unpack .../64-libgl1_1.3.2-1_amd64.deb ...
+#7 58.57 Unpacking libgl1:amd64 (1.3.2-1) ...
+#7 58.62 Selecting previously unselected package libgif7:amd64.
+#7 58.62 Preparing to unpack .../65-libgif7_5.1.9-2_amd64.deb ...
+#7 58.63 Unpacking libgif7:amd64 (5.1.9-2) ...
+#7 58.68 Selecting previously unselected package libxi6:amd64.
+#7 58.68 Preparing to unpack .../66-libxi6_2%3a1.7.10-1_amd64.deb ...
+#7 58.68 Unpacking libxi6:amd64 (2:1.7.10-1) ...
+#7 58.73 Selecting previously unselected package libxrender1:amd64.
+#7 58.73 Preparing to unpack .../67-libxrender1_1%3a0.9.10-1_amd64.deb ...
+#7 58.74 Unpacking libxrender1:amd64 (1:0.9.10-1) ...
+#7 58.79 Selecting previously unselected package x11-common.
+#7 58.80 Preparing to unpack .../68-x11-common_1%3a7.7+22_all.deb ...
+#7 58.80 Unpacking x11-common (1:7.7+22) ...
+#7 58.88 Selecting previously unselected package libxtst6:amd64.
+#7 58.88 Preparing to unpack .../69-libxtst6_2%3a1.2.3-1_amd64.deb ...
+#7 58.89 Unpacking libxtst6:amd64 (2:1.2.3-1) ...
+#7 58.93 Selecting previously unselected package openjdk-11-jre:amd64.
+#7 58.93 Preparing to unpack .../70-openjdk-11-jre_11.0.29+6-1~deb11u1_amd64.deb ...
+#7 58.93 Unpacking openjdk-11-jre:amd64 (11.0.29+6-1~deb11u1) ...
+#7 58.99 Selecting previously unselected package default-jre.
+#7 58.99 Preparing to unpack .../71-default-jre_2%3a1.11-72_amd64.deb ...
+#7 58.99 Unpacking default-jre (2:1.11-72) ...
+#7 59.03 Selecting previously unselected package openjdk-11-jdk-headless:amd64.
+#7 59.03 Preparing to unpack .../72-openjdk-11-jdk-headless_11.0.29+6-1~deb11u1_amd64.deb ...
+#7 59.04 Unpacking openjdk-11-jdk-headless:amd64 (11.0.29+6-1~deb11u1) ...
+#7 63.57 Selecting previously unselected package default-jdk-headless.
+#7 63.57 Preparing to unpack .../73-default-jdk-headless_2%3a1.11-72_amd64.deb ...
+#7 63.57 Unpacking default-jdk-headless (2:1.11-72) ...
+#7 63.61 Selecting previously unselected package openjdk-11-jdk:amd64.
+#7 63.61 Preparing to unpack .../74-openjdk-11-jdk_11.0.29+6-1~deb11u1_amd64.deb ...
+#7 63.61 Unpacking openjdk-11-jdk:amd64 (11.0.29+6-1~deb11u1) ...
+#7 63.64 Selecting previously unselected package default-jdk.
+#7 63.64 Preparing to unpack .../75-default-jdk_2%3a1.11-72_amd64.deb ...
+#7 63.65 Unpacking default-jdk (2:1.11-72) ...
+#7 63.69 Preparing to unpack .../76-libpq5_18.1-1.pgdg11+2_amd64.deb ...
+#7 63.70 Unpacking libpq5:amd64 (18.1-1.pgdg11+2) over (16.0-1.pgdg110+1) ...
+#7 63.76 Selecting previously unselected package postgresql-client-18.
+#7 63.76 Preparing to unpack .../77-postgresql-client-18_18.1-1.pgdg11+2_amd64.deb ...
+#7 63.77 Unpacking postgresql-client-18 (18.1-1.pgdg11+2) ...
+#7 63.98 Preparing to unpack .../78-postgresql-client_18+287.pgdg11+1_all.deb ...
+#7 63.99 Unpacking postgresql-client (18+287.pgdg11+1) over (16+255.pgdg110+1) ...
+#7 64.06 Setting up libgraphite2-3:amd64 (1.3.14-1) ...
+#7 64.07 Setting up liblcms2-2:amd64 (2.12~rc1-2) ...
+#7 64.08 Setting up libpciaccess0:amd64 (0.16-1) ...
+#7 64.09 Setting up libxau6:amd64 (1:1.0.9-1) ...
+#7 64.10 Setting up libxdmcp6:amd64 (1:1.1.2-3) ...
+#7 64.11 Setting up libxcb1:amd64 (1.14-3) ...
+#7 64.12 Setting up libxcb-xfixes0:amd64 (1.14-3) ...
+#7 64.13 Setting up wget (1.21-1+deb11u2) ...
+#7 64.14 Setting up java-common (0.72) ...
+#7 64.16 Setting up libglib2.0-0:amd64 (2.66.8-1+deb11u7) ...
+#7 64.19 No schema files found: doing nothing.
+#7 64.20 Setting up libglvnd0:amd64 (1.3.2-1) ...
+#7 64.21 Setting up libxcb-glx0:amd64 (1.14-3) ...
+#7 64.22 Setting up x11-common (1:7.7+22) ...
+#7 64.34 invoke-rc.d: could not determine current runlevel
+#7 64.35 invoke-rc.d: policy-rc.d denied execution of start.
+#7 64.36 Setting up libsensors-config (1:3.6.0-7) ...
+#7 64.37 Setting up libpq5:amd64 (18.1-1.pgdg11+2) ...
+#7 64.38 Setting up libxcb-shm0:amd64 (1.14-3) ...
+#7 64.39 Setting up libxcb-present0:amd64 (1.14-3) ...
+#7 64.40 Setting up libasound2-data (1.2.4-1.1) ...
+#7 64.41 Setting up libz3-4:amd64 (4.8.10-1) ...
+#7 64.42 Setting up libllvm11:amd64 (1:11.0.1-2) ...
+#7 64.43 Setting up libjpeg62-turbo:amd64 (1:2.0.6-4) ...
+#7 64.45 Setting up libx11-data (2:1.7.2-1+deb11u2) ...
+#7 64.46 Setting up libnspr4:amd64 (2:4.29-1) ...
+#7 64.47 Setting up libxcb-sync1:amd64 (1.14-3) ...
+#7 64.48 Setting up libavahi-common-data:amd64 (0.8-5+deb11u3) ...
+#7 64.49 Setting up libdbus-1-3:amd64 (1.12.28-0+deb11u1) ...
+#7 64.50 Setting up libpng16-16:amd64 (1.6.37-3+deb11u1) ...
+#7 64.51 Setting up fonts-dejavu-core (2.37-2) ...
+#7 64.55 Setting up libpcsclite1:amd64 (1.9.1-1) ...
+#7 64.56 Setting up ucf (3.0043+deb11u2) ...
+#7 64.65 Setting up libsensors5:amd64 (1:3.6.0-7) ...
+#7 64.66 Setting up libglapi-mesa:amd64 (20.3.5-1) ...
+#7 64.67 Setting up libvulkan1:amd64 (1.2.162.0-1) ...
+#7 64.68 Setting up libxcb-dri2-0:amd64 (1.14-3) ...
+#7 64.69 Setting up libgif7:amd64 (5.1.9-2) ...
+#7 64.70 Setting up libxshmfence1:amd64 (1.3-1) ...
+#7 64.71 Setting up libasound2:amd64 (1.2.4-1.1) ...
+#7 64.72 Setting up libcurl4:amd64 (7.74.0-1.3+deb11u15) ...
+#7 64.73 Setting up libx11-6:amd64 (2:1.7.2-1+deb11u2) ...
+#7 64.74 Setting up curl (7.74.0-1.3+deb11u15) ...
+#7 64.75 Setting up ca-certificates-java (20230710~deb12u1~deb11u1) ...
+#7 64.78 No JRE found. Skipping Java certificates setup.
+#7 64.78 Setting up libdrm-common (2.4.104-1) ...
+#7 64.79 Setting up libelf1:amd64 (0.183-1) ...
+#7 64.80 Setting up libxcb-dri3-0:amd64 (1.14-3) ...
+#7 64.81 Setting up libx11-xcb1:amd64 (2:1.7.2-1+deb11u2) ...
+#7 64.82 Setting up libxdamage1:amd64 (1:1.1.5-2) ...
+#7 64.83 Setting up libxrender1:amd64 (1:0.9.10-1) ...
+#7 64.84 Setting up postgresql-client-18 (18.1-1.pgdg11+2) ...
+#7 65.79 update-alternatives: using /usr/share/postgresql/18/man/man1/psql.1.gz to provide /usr/share/man/man1/psql.1.gz (psql.1.gz) in auto mode
+#7 65.83 Setting up fontconfig-config (2.13.1-4.2) ...
+#7 66.11 Setting up libavahi-common3:amd64 (0.8-5+deb11u3) ...
+#7 66.12 Setting up libxext6:amd64 (2:1.3.3-1.1) ...
+#7 66.13 Setting up libnss3:amd64 (2:3.61-1+deb11u4) ...
+#7 66.14 Setting up libxxf86vm1:amd64 (1:1.1.4-1+b2) ...
+#7 66.15 Setting up libfreetype6:amd64 (2.10.4+dfsg-1+deb11u2) ...
+#7 66.16 Setting up libxfixes3:amd64 (1:5.0.3-2) ...
+#7 66.17 Setting up libdrm2:amd64 (2.4.104-1) ...
+#7 66.18 Setting up libharfbuzz0b:amd64 (2.7.4-1) ...
+#7 66.19 Setting up libfontconfig1:amd64 (2.13.1-4.2) ...
+#7 66.20 Setting up libavahi-client3:amd64 (0.8-5+deb11u3) ...
+#7 66.21 Setting up libdrm-amdgpu1:amd64 (2.4.104-1) ...
+#7 66.22 Setting up libdrm-nouveau2:amd64 (2.4.104-1) ...
+#7 66.23 Setting up postgresql-client (18+287.pgdg11+1) ...
+#7 66.24 Setting up libxi6:amd64 (2:1.7.10-1) ...
+#7 66.25 Setting up libdrm-radeon1:amd64 (2.4.104-1) ...
+#7 66.26 Setting up libxtst6:amd64 (2:1.2.3-1) ...
+#7 66.27 Setting up libdrm-intel1:amd64 (2.4.104-1) ...
+#7 66.28 Setting up libgl1-mesa-dri:amd64 (20.3.5-1) ...
+#7 66.29 Setting up libcups2:amd64 (2.3.3op2-3+deb11u10) ...
+#7 66.30 Setting up libglx-mesa0:amd64 (20.3.5-1) ...
+#7 66.31 Setting up libglx0:amd64 (1.3.2-1) ...
+#7 66.32 Setting up openjdk-11-jre-headless:amd64 (11.0.29+6-1~deb11u1) ...
+#7 66.45 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/java to provide /usr/bin/java (java) in auto mode
+#7 66.45 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jjs to provide /usr/bin/jjs (jjs) in auto mode
+#7 66.46 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/keytool to provide /usr/bin/keytool (keytool) in auto mode
+#7 66.46 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/rmid to provide /usr/bin/rmid (rmid) in auto mode
+#7 66.47 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/rmiregistry to provide /usr/bin/rmiregistry (rmiregistry) in auto mode
+#7 66.48 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/pack200 to provide /usr/bin/pack200 (pack200) in auto mode
+#7 66.48 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/unpack200 to provide /usr/bin/unpack200 (unpack200) in auto mode
+#7 66.49 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/lib/jexec to provide /usr/bin/jexec (jexec) in auto mode
+#7 67.08 Setting up libgl1:amd64 (1.3.2-1) ...
+#7 67.09 Processing triggers for libc-bin (2.31-13+deb11u7) ...
+#7 67.12 Processing triggers for ca-certificates-java (20230710~deb12u1~deb11u1) ...
+#7 67.55 Adding debian:ACCVRAIZ1.pem
+#7 67.56 Adding debian:AC_RAIZ_FNMT-RCM.pem
+#7 67.56 Adding debian:Actalis_Authentication_Root_CA.pem
+#7 67.57 Adding debian:AffirmTrust_Commercial.pem
+#7 67.57 Adding debian:AffirmTrust_Networking.pem
+#7 67.57 Adding debian:AffirmTrust_Premium.pem
+#7 67.59 Adding debian:AffirmTrust_Premium_ECC.pem
+#7 67.60 Adding debian:Amazon_Root_CA_1.pem
+#7 67.60 Adding debian:Amazon_Root_CA_2.pem
+#7 67.60 Adding debian:Amazon_Root_CA_3.pem
+#7 67.60 Adding debian:Amazon_Root_CA_4.pem
+#7 67.61 Adding debian:Atos_TrustedRoot_2011.pem
+#7 67.61 Adding debian:Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.pem
+#7 67.62 Adding debian:Baltimore_CyberTrust_Root.pem
+#7 67.62 Adding debian:Buypass_Class_2_Root_CA.pem
+#7 67.63 Adding debian:Buypass_Class_3_Root_CA.pem
+#7 67.63 Adding debian:CA_Disig_Root_R2.pem
+#7 67.63 Adding debian:CFCA_EV_ROOT.pem
+#7 67.64 Adding debian:COMODO_Certification_Authority.pem
+#7 67.64 Adding debian:COMODO_ECC_Certification_Authority.pem
+#7 67.64 Adding debian:COMODO_RSA_Certification_Authority.pem
+#7 67.65 Adding debian:Certigna.pem
+#7 67.65 Adding debian:Certigna_Root_CA.pem
+#7 67.65 Adding debian:Certum_Trusted_Network_CA.pem
+#7 67.57 Adding debian:Certum_Trusted_Network_CA_2.pem
+#7 67.57 Adding debian:Chambers_of_Commerce_Root_-_2008.pem
+#7 67.58 Adding debian:Comodo_AAA_Services_root.pem
+#7 67.58 Adding debian:Cybertrust_Global_Root.pem
+#7 67.58 Adding debian:D-TRUST_Root_Class_3_CA_2_2009.pem
+#7 67.59 Adding debian:D-TRUST_Root_Class_3_CA_2_EV_2009.pem
+#7 67.59 Adding debian:DST_Root_CA_X3.pem
+#7 67.59 Adding debian:DigiCert_Assured_ID_Root_CA.pem
+#7 67.60 Adding debian:DigiCert_Assured_ID_Root_G2.pem
+#7 67.60 Adding debian:DigiCert_Assured_ID_Root_G3.pem
+#7 67.60 Adding debian:DigiCert_Global_Root_CA.pem
+#7 67.60 Adding debian:DigiCert_Global_Root_G2.pem
+#7 67.61 Adding debian:DigiCert_Global_Root_G3.pem
+#7 67.61 Adding debian:DigiCert_High_Assurance_EV_Root_CA.pem
+#7 67.61 Adding debian:DigiCert_Trusted_Root_G4.pem
+#7 67.62 Adding debian:E-Tugra_Certification_Authority.pem
+#7 67.62 Adding debian:EC-ACC.pem
+#7 67.63 Adding debian:Entrust.net_Premium_2048_Secure_Server_CA.pem
+#7 67.63 Adding debian:Entrust_Root_Certification_Authority.pem
+#7 67.63 Adding debian:Entrust_Root_Certification_Authority_-_EC1.pem
+#7 67.64 Adding debian:Entrust_Root_Certification_Authority_-_G2.pem
+#7 67.64 Adding debian:Entrust_Root_Certification_Authority_-_G4.pem
+#7 67.64 Adding debian:GDCA_TrustAUTH_R5_ROOT.pem
+#7 67.65 Adding debian:GTS_Root_R1.pem
+#7 67.65 Adding debian:GTS_Root_R2.pem
+#7 67.65 Adding debian:GTS_Root_R3.pem
+#7 67.66 Adding debian:GTS_Root_R4.pem
+#7 67.66 Adding debian:GeoTrust_Primary_Certification_Authority_-_G2.pem
+#7 67.66 Adding debian:GlobalSign_ECC_Root_CA_-_R4.pem
+#7 67.66 Adding debian:GlobalSign_ECC_Root_CA_-_R5.pem
+#7 67.67 Adding debian:GlobalSign_Root_CA.pem
+#7 67.67 Adding debian:GlobalSign_Root_CA_-_R2.pem
+#7 67.67 Adding debian:GlobalSign_Root_CA_-_R3.pem
+#7 67.68 Adding debian:GlobalSign_Root_CA_-_R6.pem
+#7 67.68 Adding debian:Global_Chambersign_Root_-_2008.pem
+#7 67.69 Adding debian:Go_Daddy_Class_2_CA.pem
+#7 67.69 Adding debian:Go_Daddy_Root_Certificate_Authority_-_G2.pem
+#7 67.69 Adding debian:Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.pem
+#7 67.70 Adding debian:Hellenic_Academic_and_Research_Institutions_RootCA_2011.pem
+#7 67.70 Adding debian:Hellenic_Academic_and_Research_Institutions_RootCA_2015.pem
+#7 67.70 Adding debian:Hongkong_Post_Root_CA_1.pem
+#7 67.71 Adding debian:Hongkong_Post_Root_CA_3.pem
+#7 67.71 Adding debian:ISRG_Root_X1.pem
+#7 67.71 Adding debian:IdenTrust_Commercial_Root_CA_1.pem
+#7 67.72 Adding debian:IdenTrust_Public_Sector_Root_CA_1.pem
+#7 67.72 Adding debian:Izenpe.com.pem
+#7 67.73 Adding debian:Microsec_e-Szigno_Root_CA_2009.pem
+#7 67.73 Adding debian:Microsoft_ECC_Root_Certificate_Authority_2017.pem
+#7 67.74 Adding debian:Microsoft_RSA_Root_Certificate_Authority_2017.pem
+#7 67.74 Adding debian:NAVER_Global_Root_Certification_Authority.pem
+#7 67.75 Adding debian:NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem
+#7 67.75 Adding debian:Network_Solutions_Certificate_Authority.pem
+#7 67.76 Adding debian:OISTE_WISeKey_Global_Root_GB_CA.pem
+#7 67.76 Adding debian:OISTE_WISeKey_Global_Root_GC_CA.pem
+#7 67.76 Adding debian:QuoVadis_Root_CA.pem
+#7 67.77 Adding debian:QuoVadis_Root_CA_1_G3.pem
+#7 67.77 Adding debian:QuoVadis_Root_CA_2.pem
+#7 67.77 Adding debian:QuoVadis_Root_CA_2_G3.pem
+#7 67.78 Adding debian:QuoVadis_Root_CA_3.pem
+#7 67.78 Adding debian:QuoVadis_Root_CA_3_G3.pem
+#7 67.79 Adding debian:SSL.com_EV_Root_Certification_Authority_ECC.pem
+#7 67.79 Adding debian:SSL.com_EV_Root_Certification_Authority_RSA_R2.pem
+#7 67.36 Adding debian:SSL.com_Root_Certification_Authority_ECC.pem
+#7 67.37 Adding debian:SSL.com_Root_Certification_Authority_RSA.pem
+#7 67.37 Adding debian:SZAFIR_ROOT_CA2.pem
+#7 67.37 Adding debian:SecureSign_RootCA11.pem
+#7 67.38 Adding debian:SecureTrust_CA.pem
+#7 67.38 Adding debian:Secure_Global_CA.pem
+#7 67.38 Adding debian:Security_Communication_RootCA2.pem
+#7 67.39 Adding debian:Security_Communication_Root_CA.pem
+#7 67.39 Adding debian:Sonera_Class_2_Root_CA.pem
+#7 67.40 Adding debian:Staat_der_Nederlanden_EV_Root_CA.pem
+#7 67.40 Adding debian:Staat_der_Nederlanden_Root_CA_-_G3.pem
+#7 67.41 Adding debian:Starfield_Class_2_CA.pem
+#7 67.41 Adding debian:Starfield_Root_Certificate_Authority_-_G2.pem
+#7 67.41 Adding debian:Starfield_Services_Root_Certificate_Authority_-_G2.pem
+#7 67.42 Adding debian:SwissSign_Gold_CA_-_G2.pem
+#7 67.43 Adding debian:SwissSign_Silver_CA_-_G2.pem
+#7 67.43 Adding debian:T-TeleSec_GlobalRoot_Class_2.pem
+#7 67.43 Adding debian:T-TeleSec_GlobalRoot_Class_3.pem
+#7 67.44 Adding debian:TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.pem
+#7 67.44 Adding debian:TWCA_Global_Root_CA.pem
+#7 67.44 Adding debian:TWCA_Root_Certification_Authority.pem
+#7 67.45 Adding debian:TeliaSonera_Root_CA_v1.pem
+#7 67.45 Adding debian:TrustCor_ECA-1.pem
+#7 67.45 Adding debian:TrustCor_RootCert_CA-1.pem
+#7 67.46 Adding debian:TrustCor_RootCert_CA-2.pem
+#7 67.46 Adding debian:Trustis_FPS_Root_CA.pem
+#7 67.47 Adding debian:Trustwave_Global_Certification_Authority.pem
+#7 67.47 Adding debian:Trustwave_Global_ECC_P256_Certification_Authority.pem
+#7 67.47 Adding debian:Trustwave_Global_ECC_P384_Certification_Authority.pem
+#7 67.47 Adding debian:UCA_Extended_Validation_Root.pem
+#7 67.48 Adding debian:UCA_Global_G2_Root.pem
+#7 67.48 Adding debian:USERTrust_ECC_Certification_Authority.pem
+#7 67.48 Adding debian:USERTrust_RSA_Certification_Authority.pem
+#7 67.49 Adding debian:VeriSign_Universal_Root_Certification_Authority.pem
+#7 67.49 Adding debian:XRamp_Global_CA_Root.pem
+#7 67.49 Adding debian:certSIGN_ROOT_CA.pem
+#7 67.49 Adding debian:certSIGN_Root_CA_G2.pem
+#7 67.49 Adding debian:e-Szigno_Root_CA_2017.pem
+#7 67.50 Adding debian:ePKI_Root_Certification_Authority.pem
+#7 67.50 Adding debian:emSign_ECC_Root_CA_-_C3.pem
+#7 67.50 Adding debian:emSign_ECC_Root_CA_-_G3.pem
+#7 67.50 Adding debian:emSign_Root_CA_-_C1.pem
+#7 67.50 Adding debian:emSign_Root_CA_-_G1.pem
+#7 67.54 done.
+#7 67.55 Setting up openjdk-11-jre:amd64 (11.0.29+6-1~deb11u1) ...
+#7 67.56 Setting up openjdk-11-jdk-headless:amd64 (11.0.29+6-1~deb11u1) ...
+#7 67.58 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jar to provide /usr/bin/jar (jar) in auto mode
+#7 67.58 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jarsigner to provide /usr/bin/jarsigner (jarsigner) in auto mode
+#7 67.59 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/javac to provide /usr/bin/javac (javac) in auto mode
+#7 67.59 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/javadoc to provide /usr/bin/javadoc (javadoc) in auto mode
+#7 67.60 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/javap to provide /usr/bin/javap (javap) in auto mode
+#7 67.60 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jcmd to provide /usr/bin/jcmd (jcmd) in auto mode
+#7 67.61 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jdb to provide /usr/bin/jdb (jdb) in auto mode
+#7 67.61 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jdeprscan to provide /usr/bin/jdeprscan (jdeprscan) in auto mode
+#7 67.62 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jdeps to provide /usr/bin/jdeps (jdeps) in auto mode
+#7 67.62 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jfr to provide /usr/bin/jfr (jfr) in auto mode
+#7 67.63 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jimage to provide /usr/bin/jimage (jimage) in auto mode
+#7 67.64 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jinfo to provide /usr/bin/jinfo (jinfo) in auto mode
+#7 67.64 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jlink to provide /usr/bin/jlink (jlink) in auto mode
+#7 67.65 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jmap to provide /usr/bin/jmap (jmap) in auto mode
+#7 67.66 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jmod to provide /usr/bin/jmod (jmod) in auto mode
+#7 67.67 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jps to provide /usr/bin/jps (jps) in auto mode
+#7 67.68 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jrunscript to provide /usr/bin/jrunscript (jrunscript) in auto mode
+#7 67.69 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jshell to provide /usr/bin/jshell (jshell) in auto mode
+#7 67.69 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jstack to provide /usr/bin/jstack (jstack) in auto mode
+#7 67.70 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jstat to provide /usr/bin/jstat (jstat) in auto mode
+#7 67.70 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jstatd to provide /usr/bin/jstatd (jstatd) in auto mode
+#7 67.71 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/rmic to provide /usr/bin/rmic (rmic) in auto mode
+#7 67.72 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/serialver to provide /usr/bin/serialver (serialver) in auto mode
+#7 67.72 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jaotc to provide /usr/bin/jaotc (jaotc) in auto mode
+#7 67.73 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jhsdb to provide /usr/bin/jhsdb (jhsdb) in auto mode
+#7 67.73 Setting up openjdk-11-jdk:amd64 (11.0.29+6-1~deb11u1) ...
+#7 67.75 update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/jconsole to provide /usr/bin/jconsole (jconsole) in auto mode
+#7 67.75 Setting up default-jre-headless (2:1.11-72) ...
+#7 67.76 Setting up default-jre (2:1.11-72) ...
+#7 67.77 Setting up default-jdk-headless (2:1.11-72) ...
+#7 67.78 Setting up default-jdk (2:1.11-72) ...
+#7 DONE 68.3s
+
+#8 [3/6] RUN curl -fsSL https://archive.apache.org/dist/kafka/3.6.0/kafka_2.13-3.6.0.tgz     | tar -xz -C /opt/     && ln -s /opt/kafka_2.13-3.6.0 /opt/kafka
+#8 DONE 86.6s
+
+#9 [4/6] RUN curl -fsSL https://archive.apache.org/dist/spark/spark-3.4.1/spark-3.4.1-bin-hadoop3.tgz     | tar -xz -C /opt/     && ln -s /opt/spark-3.4.1-bin-hadoop3 /opt/spark
+#9 DONE 266.0s
+
+#10 [5/6] COPY requirements.txt /tmp/requirements.txt
+#10 DONE 0.1s
+
+#11 [6/6] RUN pip install --no-cache-dir -r /tmp/requirements.txt
+#11 2.481 Collecting kafka-python
+#11 2.744   Downloading kafka_python-2.3.0-py2.py3-none-any.whl (326 kB)
+#11 2.893      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 326.3/326.3 kB 2.2 MB/s eta 0:00:00
+#11 2.899 Requirement already satisfied: pandas in /home/airflow/.local/lib/python3.10/site-packages (from -r /tmp/requirements.txt (line 2)) (2.1.2)
+#11 2.899 Requirement already satisfied: numpy in /home/airflow/.local/lib/python3.10/site-packages (from -r /tmp/requirements.txt (line 3)) (1.24.4)
+#11 2.900 Requirement already satisfied: psycopg2-binary in /home/airflow/.local/lib/python3.10/site-packages (from -r /tmp/requirements.txt (line 4)) (2.9.9)
+#11 3.168 Collecting torch
+#11 3.215   Downloading torch-2.9.1-cp310-cp310-manylinux_2_28_x86_64.whl (899.8 MB)
+#11 171.7      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 899.8/899.8 MB 3.8 MB/s eta 0:00:00
+#11 173.4 Collecting transformers==4.36.0
+#11 173.4   Downloading transformers-4.36.0-py3-none-any.whl (8.2 MB)
+#11 175.3      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.2/8.2 MB 4.4 MB/s eta 0:00:00
+#11 175.5 Collecting sentencepiece
+#11 175.6   Downloading sentencepiece-0.2.1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (1.4 MB)
+#11 175.9      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 5.4 MB/s eta 0:00:00
+#11 176.0 Collecting pyspark==3.4.1
+#11 176.0   Downloading pyspark-3.4.1.tar.gz (310.8 MB)
+#11 252.7      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 310.8/310.8 MB 3.9 MB/s eta 0:00:00
+#11 257.6   Preparing metadata (setup.py): started
+#11 259.0   Preparing metadata (setup.py): finished with status 'done'
+#11 259.5 Requirement already satisfied: packaging>=20.0 in /home/airflow/.local/lib/python3.10/site-packages (from transformers==4.36.0->-r /tmp/requirements.txt (line 6)) (23.2)
+#11 259.7 Collecting huggingface-hub<1.0,>=0.19.3
+#11 259.7   Downloading huggingface_hub-0.36.0-py3-none-any.whl (566 kB)
+#11 259.9      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.1/566.1 kB 2.4 MB/s eta 0:00:00
+#11 259.9 Requirement already satisfied: filelock in /home/airflow/.local/lib/python3.10/site-packages (from transformers==4.36.0->-r /tmp/requirements.txt (line 6)) (3.13.1)
+#11 259.9 Requirement already satisfied: requests in /home/airflow/.local/lib/python3.10/site-packages (from transformers==4.36.0->-r /tmp/requirements.txt (line 6)) (2.31.0)
+#11 260.6 Collecting tokenizers<0.19,>=0.14
+#11 260.7   Downloading tokenizers-0.15.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.6 MB)
+#11 261.5      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.6/3.6 MB 4.1 MB/s eta 0:00:00
+#11 261.5 Requirement already satisfied: pyyaml>=5.1 in /home/airflow/.local/lib/python3.10/site-packages (from transformers==4.36.0->-r /tmp/requirements.txt (line 6)) (6.0.1)
+#11 262.9 Collecting regex!=2019.12.17
+#11 263.0   Downloading regex-2025.11.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (791 kB)
+#11 263.2      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 791.7/791.7 kB 3.5 MB/s eta 0:00:00
+#11 263.7 Collecting safetensors>=0.3.1
+#11 263.8   Downloading safetensors-0.7.0-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (507 kB)
+#11 263.9      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 507.2/507.2 kB 2.9 MB/s eta 0:00:00
+#11 264.1 Collecting tqdm>=4.27
+#11 264.1   Downloading tqdm-4.67.1-py3-none-any.whl (78 kB)
+#11 264.2      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 78.5/78.5 kB 5.7 MB/s eta 0:00:00
+#11 264.3 Collecting py4j==0.10.9.7
+#11 264.3   Downloading py4j-0.10.9.7-py2.py3-none-any.whl (200 kB)
+#11 264.3      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 200.5/200.5 kB 5.5 MB/s eta 0:00:00
+#11 264.4 Requirement already satisfied: tzdata>=2022.1 in /home/airflow/.local/lib/python3.10/site-packages (from pandas->-r /tmp/requirements.txt (line 2)) (2023.3)
+#11 264.4 Requirement already satisfied: python-dateutil>=2.8.2 in /home/airflow/.local/lib/python3.10/site-packages (from pandas->-r /tmp/requirements.txt (line 2)) (2.8.2)
+#11 264.4 Requirement already satisfied: pytz>=2020.1 in /home/airflow/.local/lib/python3.10/site-packages (from pandas->-r /tmp/requirements.txt (line 2)) (2023.3.post1)
+#11 264.6 Collecting nvidia-cudnn-cu12==9.10.2.21
+#11 264.6   Downloading nvidia_cudnn_cu12-9.10.2.21-py3-none-manylinux_2_27_x86_64.whl (706.8 MB)
+#11 385.2      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 706.8/706.8 MB 14.3 MB/s eta 0:00:00
+#11 386.0 Collecting nvidia-cufile-cu12==1.13.1.3
+#11 386.0   Downloading nvidia_cufile_cu12-1.13.1.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.2 MB)
+#11 386.2      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 9.8 MB/s eta 0:00:00
+#11 386.2 Collecting nvidia-cusparselt-cu12==0.7.1
+#11 386.3   Downloading nvidia_cusparselt_cu12-0.7.1-py3-none-manylinux2014_x86_64.whl (287.2 MB)
+#11 455.2      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 287.2/287.2 MB 2.0 MB/s eta 0:00:00
+#11 455.5 Requirement already satisfied: fsspec>=0.8.5 in /home/airflow/.local/lib/python3.10/site-packages (from torch->-r /tmp/requirements.txt (line 5)) (2023.10.0)
+#11 455.6 Collecting typing-extensions>=4.10.0
+#11 455.6   Downloading typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+#11 455.6      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.6/44.6 kB 2.7 MB/s eta 0:00:00
+#11 455.7 Collecting nvidia-cusolver-cu12==11.7.3.90
+#11 455.7   Downloading nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_x86_64.whl (267.5 MB)
+#11 534.6      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 267.5/267.5 MB 2.9 MB/s eta 0:00:00
+#11 534.8 Requirement already satisfied: jinja2 in /home/airflow/.local/lib/python3.10/site-packages (from torch->-r /tmp/requirements.txt (line 5)) (3.1.2)
+#11 534.9 Collecting nvidia-nvjitlink-cu12==12.8.93
+#11 534.9   Downloading nvidia_nvjitlink_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (39.3 MB)
+#11 559.6      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 39.3/39.3 MB 2.7 MB/s eta 0:00:00
+#11 559.7 Collecting nvidia-cublas-cu12==12.8.4.1
+#11 559.7   Downloading nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl (594.3 MB)
+#11 750.9      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 594.3/594.3 MB 2.7 MB/s eta 0:00:00
+#11 751.5 Collecting triton==3.5.1
+#11 751.6   Downloading triton-3.5.1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (170.3 MB)
+#11 818.7      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 170.3/170.3 MB 1.3 MB/s eta 0:00:00
+#11 819.0 Collecting nvidia-nvshmem-cu12==3.3.20
+#11 819.0   Downloading nvidia_nvshmem_cu12-3.3.20-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (124.7 MB)
+#11 850.9      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 124.7/124.7 MB 9.3 MB/s eta 0:00:00
+#11 851.1 Collecting sympy>=1.13.3
+#11 851.2   Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+#11 851.6      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 13.3 MB/s eta 0:00:00
+#11 851.7 Collecting nvidia-cuda-nvrtc-cu12==12.8.93
+#11 851.8   Downloading nvidia_cuda_nvrtc_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (88.0 MB)
+#11 858.5      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 88.0/88.0 MB 11.5 MB/s eta 0:00:00
+#11 858.7 Collecting networkx>=2.5.1
+#11 858.8   Downloading networkx-3.4.2-py3-none-any.whl (1.7 MB)
+#11 858.9      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 14.5 MB/s eta 0:00:00
+#11 859.0 Collecting nvidia-cuda-cupti-cu12==12.8.90
+#11 859.0   Downloading nvidia_cuda_cupti_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (10.2 MB)
+#11 860.3      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.2/10.2 MB 8.2 MB/s eta 0:00:00
+#11 860.4 Collecting nvidia-nccl-cu12==2.27.5
+#11 860.4   Downloading nvidia_nccl_cu12-2.27.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (322.3 MB)
+#11 996.5      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 322.3/322.3 MB 2.2 MB/s eta 0:00:00
+#11 996.6 Collecting nvidia-cuda-runtime-cu12==12.8.90
+#11 996.6   Downloading nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (954 kB)
+#11 996.5      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 954.8/954.8 kB 2.6 MB/s eta 0:00:00
+#11 996.6 Collecting nvidia-cusparse-cu12==12.5.8.93
+#11 996.7   Downloading nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (288.2 MB)
+#11 1140.3      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 288.2/288.2 MB 3.2 MB/s eta 0:00:00
+#11 1140.6 Collecting nvidia-nvtx-cu12==12.8.90
+#11 1140.7   Downloading nvidia_nvtx_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (89 kB)
+#11 1140.7      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 90.0/90.0 kB 2.5 MB/s eta 0:00:00
+#11 1140.8 Collecting nvidia-curand-cu12==10.3.9.90
+#11 1140.8   Downloading nvidia_curand_cu12-10.3.9.90-py3-none-manylinux_2_27_x86_64.whl (63.6 MB)
+#11 1167.6      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.6/63.6 MB 3.6 MB/s eta 0:00:00
+#11 1167.7 Collecting nvidia-cufft-cu12==11.3.3.83
+#11 1167.8   Downloading nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (193.1 MB)
+#11 1209.5      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 193.1/193.1 MB 3.8 MB/s eta 0:00:00
+#11 1210.2 Collecting hf-xet<2.0.0,>=1.1.3
+#11 1210.2   Downloading hf_xet-1.2.0-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+#11 1211.2      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 3.4 MB/s eta 0:00:00
+#11 1211.2 Requirement already satisfied: six>=1.5 in /home/airflow/.local/lib/python3.10/site-packages (from python-dateutil>=2.8.2->pandas->-r /tmp/requirements.txt (line 2)) (1.16.0)
+#11 1211.4 Collecting mpmath<1.4,>=1.1.0
+#11 1211.4   Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#11 1211.6      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 4.4 MB/s eta 0:00:00
+#11 1211.6 Requirement already satisfied: MarkupSafe>=2.0 in /home/airflow/.local/lib/python3.10/site-packages (from jinja2->torch->-r /tmp/requirements.txt (line 5)) (2.1.3)
+#11 1211.7 Requirement already satisfied: urllib3<3,>=1.21.1 in /home/airflow/.local/lib/python3.10/site-packages (from requests->transformers==4.36.0->-r /tmp/requirements.txt (line 6)) (1.26.18)
+#11 1211.7 Requirement already satisfied: certifi>=2017.4.17 in /home/airflow/.local/lib/python3.10/site-packages (from requests->transformers==4.36.0->-r /tmp/requirements.txt (line 6)) (2023.7.22)
+#11 1211.7 Requirement already satisfied: idna<4,>=2.5 in /home/airflow/.local/lib/python3.10/site-packages (from requests->transformers==4.36.0->-r /tmp/requirements.txt (line 6)) (3.4)
+#11 1211.7 Requirement already satisfied: charset-normalizer<4,>=2 in /home/airflow/.local/lib/python3.10/site-packages (from requests->transformers==4.36.0->-r /tmp/requirements.txt (line 6)) (3.3.2)
+#11 1211.7 Building wheels for collected packages: pyspark
+#11 1211.7   Building wheel for pyspark (setup.py): started
+#11 1235.8   Building wheel for pyspark (setup.py): finished with status 'done'
+#11 1236.1   Created wheel for pyspark: filename=pyspark-3.4.1-py2.py3-none-any.whl size=311285388 sha256=bdceb0dc5275caded9024018f2a1717fafdbae50d829c8d1cabd9abcbe90838f
+#11 1236.1   Stored in directory: /tmp/pip-ephem-wheel-cache-kzlpvhxs/wheels/0d/77/a3/ff2f74cc9ab41f8f594dabf0579c2a7c6de920d584206e0834
+#11 1236.1 Successfully built pyspark
+#11 1241.3 Installing collected packages: py4j, nvidia-cusparselt-cu12, mpmath, kafka-python, typing-extensions, triton, tqdm, sympy, sentencepiece, safetensors, regex, pyspark, nvidia-nvtx-cu12, nvidia-nvshmem-cu12, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-curand-cu12, nvidia-cufile-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cupti-cu12, nvidia-cublas-cu12, networkx, hf-xet, nvidia-cusparse-cu12, nvidia-cufft-cu12, nvidia-cudnn-cu12, huggingface-hub, tokenizers, nvidia-cusolver-cu12, transformers, torch
+#11 1245.6   Attempting uninstall: typing-extensions
+#11 1245.6     Found existing installation: typing_extensions 4.8.0
+#11 1245.6     Uninstalling typing_extensions-4.8.0:
+#11 1246.3       Successfully uninstalled typing_extensions-4.8.0
+#11 1437.9 Successfully installed hf-xet-1.2.0 huggingface-hub-0.36.0 kafka-python-2.3.0 mpmath-1.3.0 networkx-3.4.2 nvidia-cublas-cu12-12.8.4.1 nvidia-cuda-cupti-cu12-12.8.90 nvidia-cuda-nvrtc-cu12-12.8.93 nvidia-cuda-runtime-cu12-12.8.90 nvidia-cudnn-cu12-9.10.2.21 nvidia-cufft-cu12-11.3.3.83 nvidia-cufile-cu12-1.13.1.3 nvidia-curand-cu12-10.3.9.90 nvidia-cusolver-cu12-11.7.3.90 nvidia-cusparse-cu12-12.5.8.93 nvidia-cusparselt-cu12-0.7.1 nvidia-nccl-cu12-2.27.5 nvidia-nvjitlink-cu12-12.8.93 nvidia-nvshmem-cu12-3.3.20 nvidia-nvtx-cu12-12.8.90 py4j-0.10.9.7 pyspark-3.4.1 regex-2025.11.3 safetensors-0.7.0 sentencepiece-0.2.1 sympy-1.14.0 tokenizers-0.15.2 torch-2.9.1 tqdm-4.67.1 transformers-4.36.0 triton-3.5.1 typing-extensions-4.15.0
+#11 1438.2 
+#11 1438.2 [notice] A new release of pip is available: 23.0.1 -> 25.3
+#11 1438.2 [notice] To update, run: pip install --upgrade pip
+#11 DONE 1456.1s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 487.5s done
+#12 exporting manifest sha256:23512897e966ede6d6724a54c4948fcabc886c6c5cfac1a8a69a1e6be25e9523 0.0s done
+#12 exporting config sha256:aead32acb6313be5dc26d2c1585047476aaf46ed259c86e243b0bed2076de74e 0.0s done
+#12 exporting attestation manifest sha256:9c679836653a1d995bf02ae9fc51676f1b80821b9ca7bfd9308ebccb090708e0 0.0s done
+#12 exporting manifest list sha256:d7d107db9b8380cbad1b2cefd8ba886597ac5e1dd1bf64ca61afa9f84834ada4 0.0s done
+#12 naming to docker.io/library/demo_se363_airflow:custom 0.0s done
+#12 unpacking to docker.io/library/demo_se363_airflow:custom
+#12 unpacking to docker.io/library/demo_se363_airflow:custom 322.4s done
+#12 DONE 810.2s

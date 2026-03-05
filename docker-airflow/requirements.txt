@@ -1,0 +1,9 @@
+kafka-python
+pandas
+numpy
+psycopg2-binary
+torch
+transformers==4.36.0
+sentencepiece
+pyspark==3.4.1
+sentencepiece
